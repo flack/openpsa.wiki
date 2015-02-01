@@ -1,8 +1,3 @@
----
-title: OpenPSA
-permalink: /OpenPSA/
----
-
 OpenPSA (Open Professional Services Automation) is a management suite for software consultancies. It provides the following prebuilt components:
 
 -   [contact management](/org.openpsa.contacts "wikilink")
