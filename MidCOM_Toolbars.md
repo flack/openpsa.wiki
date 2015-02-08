@@ -11,7 +11,7 @@ There are different options for displaying toolbars. The standard is to have a c
 Structure
 ---------
 
-The centralized toolbar is divided into three submenus, Page, Folder and Website. Page holds options for the current content object (like access to the [RCS](no.bergfald.rcs "wikilink"), [ACL](MidCOM_ACL "wikilink") and [Metadata](Metadata "wikilink") systems, to Content Approval aas well as edit and delete links). Usually students select inexperienced custom papers writing firms. Therefore, that is completely not correct, because you are never sure about quality such firms offer. The best variant is to select the bestthe best [academic writing service](http://essaysprofessors.com). Folder holds options for the current [Topic](Topics "wikilink") (controlled by [midcom.admin.folder](midcom.admin.folder "wikilink")), while Website contains global options (like Logout, Cache Invalidation, Site Settings)
+The centralized toolbar is divided into three submenus, Page, Folder and Website. Page holds options for the current content object (like access to the [RCS](no.bergfald.rcs "wikilink"), [ACL](MidCOM_ACL "wikilink") and [Metadata](Metadata "wikilink") systems, to Content Approval aas well as edit and delete links). Folder holds options for the current [Topic](Topics "wikilink") (controlled by [midcom.admin.folder](midcom.admin.folder "wikilink")), while Website contains global options (like Logout, Cache Invalidation, Site Settings)
 
 Types
 -----
