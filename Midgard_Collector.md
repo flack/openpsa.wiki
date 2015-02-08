@@ -15,7 +15,7 @@ foreach ($mc->list_keys() as $key => $empty)
 }
 ```
 
-In [MidCOM](MidCOM "wikilink"), collector should always be called via the [DBA](DBA "wikilink") class, so that [MidCOM ACL](MidCOM_ACL "wikilink") checks can be executed.
+In [MidCOM](MidCOM "wikilink"), collector should always be called via the [DBA](MidCOM_Database_Abstraction_Layer "wikilink") class, so that [MidCOM ACL](MidCOM_ACL "wikilink") checks can be executed.
 
 Weblinks
 --------
