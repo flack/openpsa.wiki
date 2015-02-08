@@ -1,4 +1,4 @@
-The [MidCOM](MidCOM "wikilink") Framework includes a number of services available on [MidCOM-based Hosts](MidCOM-based_Hosts "wikilink"). They can be used in conjunction with [MidCOM Components](MidCOM_Components "wikilink"), many of them are available via the [MIDCOM PHP Superglobal](MIDCOM_PHP_Superglobal "wikilink"):
+The [MidCOM](MidCOM "wikilink") Framework includes a number of services that can be used in conjunction with [MidCOM Components](MidCOM_Components "wikilink"), many of them are available via the [MIDCOM PHP Superglobal](MIDCOM_PHP_Superglobal "wikilink"):
 
 
 - [midcom.services.auth](midcom.services.auth "wikilink"): Authentication, also the base for [MidCOM ACL](MidCOM_ACL "wikilink")
