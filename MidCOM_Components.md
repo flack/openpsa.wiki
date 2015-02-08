@@ -5,7 +5,7 @@ Besides the regular Components, which send output to the browser, there is also 
 Component Installation
 ----------------------
 
-Starting with MidCOM 2.6, Components are available as [PEAR](PEAR "wikilink") packages and can be installed using the pear command-line tool. A number of Components is installed by [Datagard](Datagard "wikilink") during installation. They provide basic features like the adminstration interface ([Asgard 2](Asgard_2 "wikilink")) and tools for site management.
+Starting with OpenPSA 9.0, components can be installed via Composer. A number of Components is bundled in the main repository. They provide basic features like the adminstration interface ([Asgard 2](Asgard_2 "wikilink")) and tools for site management.
 
 Customizing
 -----------
