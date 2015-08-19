@@ -1,6 +1,6 @@
 This [MidCOM Purecode Component](MidCOM_Purecode_Components "wikilink") holds the second generation of the [MidCOM Datamanager](MidCOM_Datamanager "wikilink") available since [MidCOM](MidCOM "wikilink") 2.5.
 
-New features include [AJAX](AJAX "wikilink") support, which lead to features like [On-Site Editing](AJAX_On-Site_Editing "wikilink") and the AJAX powered widgets detailed below. Datamanager 2 also supports forms with multiple pages and introduces the new [Datamanager2 Schemas](Datamanager2_Schemas "wikilink") (which are incompatible with the ones from DM1).
+New features include AJAX support, which lead to features like [On-Site Editing](AJAX_On-Site_Editing "wikilink") and the AJAX powered widgets detailed below. Datamanager 2 also supports forms with multiple pages and introduces the new [Datamanager2 Schemas](Datamanager2_Schemas "wikilink") (which are incompatible with the ones from DM1).
 
 ### Widgets
 
