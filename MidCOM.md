@@ -28,7 +28,7 @@ The new OpenPSA application and the underlying framework start with version numb
 Installation
 ------------
 
-OpenPSA 9.0 libraries and applications are installable via [Composer](Composer "wikilink") and available on [Packagist](Packagist "wikilink").
+OpenPSA 9.0 libraries and applications are installable via [Composer](https://getcomposer.org) and available on [Packagist](https://packagist.org/providers/openpsa/openpsa).
 
 MidCOM versions between 2.6.0 and 8.09 are available as [PEAR](PEAR "wikilink") packages to ease installation and tracking dependencies. The installation can be triggered from [Datagard](Datagard "wikilink"), additional packages can be installed from the command line. To enable MidCOM for a specific website, one can create a new [Host](Hosts "wikilink") with [Midgard Sitewizard](Midgard_Sitewizard "wikilink") or modify the respective [Page Elements](Page_Elements "wikilink") for an existing Host. If you choose the manual installation, the MidCOM root [Topic](Topics "wikilink") must be enabled in a [Host](Hosts "wikilink")'s [Root Page](Root_Page "wikilink"), usually in [code-global](code-global "wikilink") or [code-init](code-init "wikilink"). Furthermore, a link to the `static` directory, which is usually called [midcom-static](midcom-static "wikilink"), must be acessible to Apache from the Virtual Host's DocumentRoot.
 
