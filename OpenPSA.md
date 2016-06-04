@@ -20,7 +20,7 @@ The [component framework](OpenPSA_Framework "wikilink") provides an interface fo
 Installation
 ------------
 
-OpenPSA 9 preview versions have to be installed manually from github for now, see [OpenPSA installation](OpenPSA_installation "wikilink").
+OpenPSA 9 can be installed via Composer, see [OpenPSA installation](OpenPSA_installation "wikilink").
 
 OpenPSA 8.09.x versions can be installed via PEAR from the midgard-project channel. Starting from version 8.09.6, OpenPSA can be installed and configured directly from the [Datagard](Datagard "wikilink") command line.
 
