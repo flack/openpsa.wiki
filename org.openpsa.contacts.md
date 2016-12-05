@@ -1,4 +1,4 @@
-This [MidCOM Component](MidCOM_Components "wikilink") provides a contact management system for [OpenPSA](OpenPSA "wikilink"). It is used by other parts of the system wherever person- or group-specific information is processed. The component's features include
+This [MidCOM Component](MidCOM Components "wikilink") provides a contact management system for [OpenPSA](OpenPSA "wikilink"). It is used by other parts of the system wherever person- or group-specific information is processed. The component's features include
 
 -   Management of contacts and organizations
 -   a personal shortlist of contacts
