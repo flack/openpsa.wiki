@@ -40,5 +40,3 @@ Weblinks
 [Official project page](http://www.openpsa2.org/)
 
 [github repository](https://github.com/flack/openpsa)
-
-[Category:Midgard](Category:Midgard "wikilink")[Category:MidCOM](Category:MidCOM "wikilink")[Category:OpenPSA](Category:OpenPSA "wikilink")
