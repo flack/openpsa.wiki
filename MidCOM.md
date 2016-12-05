@@ -1,24 +1,24 @@
-[MidCOM] (short for "[Midgard] Component Framework") is an Open Source Content Management Framework written in PHP. It provides a number of [services](MidCOM_Services "wikilink") (like [authentication](midcom.services.auth "wikilink"), [user notification](midcom.services.uimessages "wikilink") and [revision control](midcom.services.rcs "wikilink")), a database abstraction layer (DBA) around Midgard objects and an interface for writing modules in the form of [MidCOM Components].
+[MidCOM](MidCOM) (short for "[Midgard](Midgard) Component Framework") is an Open Source Content Management Framework written in PHP. It provides a number of [services](MidCOM_Services "wikilink") (like [authentication](midcom.services.auth "wikilink"), [user notification](midcom.services.uimessages "wikilink") and [revision control](midcom.services.rcs "wikilink")), a database abstraction layer (DBA) around Midgard objects and an interface for writing modules in the form of [MidCOM Components](MidCOM Components).
 
 For content management, WYSIWYG editors like TinyMCE and jQuery-based [Datamanager2](MidCOM_Datamanager "wikilink") widgets facilitate content editing on the actual website. Many more [MidCOM Features](MidCOM_Features "wikilink") are described in a separate article.
 
 Development
 -----------
 
-MidCOM uses the [Midgard] API via a [Database Abstraction Layer](MidCOM_Database_Abstraction_Layer "wikilink") for most DB access with [MgdSchema] based entities. It offers a [Style Engine](MidCOM_Style_Engine "wikilink") for rendering ([templates](Templating_in_MidCOM "wikilink"). Routing is component and topic-based and can be extended with [MidCOM URL Methods](MidCOM_URL_Methods "wikilink") to embed commands into request URLs.
+MidCOM uses the [Midgard](Midgard) API via a [Database Abstraction Layer](MidCOM_Database_Abstraction_Layer "wikilink") for most DB access with [MgdSchema](MgdSchema) based entities. It offers a [Style Engine](MidCOM_Style_Engine "wikilink") for rendering ([templates](Templating_in_MidCOM "wikilink"). Routing is component and topic-based and can be extended with [MidCOM URL Methods](MidCOM_URL_Methods "wikilink") to embed commands into request URLs.
 
 See also:
 
 [MidCOM Constants](MidCOM_Constants "wikilink")
 
-[MidCOM PHP Superglobal](MidCOM_PHP_Superglobal "wikilink")
+[MidCOM PHP Superglobal](MidCOM_PHP_Superglobal)
 
 [MidCOM API](MidCOM_API "wikilink")
 
 History
 -------
 
-MidCOM was originally developed separate from the [Midgard] core, but was later included in the standard distribution. Before [MidCOM 2.0](MidCOM_2.0 "wikilink"), MidCOM's functionality was stored in a MySQL database, starting from version 2.0, it is stored in the file system. [midcom-fs] is the designation for current versions, as opposed to [midcom-db], which refers to 1.x versions.
+MidCOM was originally developed separate from the [Midgard](Midgard) core, but was later included in the standard distribution. Before [MidCOM 2.0](MidCOM_2.0 "wikilink"), MidCOM's functionality was stored in a MySQL database, starting from version 2.0, it is stored in the file system. [midcom-fs](midcom-fs) is the designation for current versions, as opposed to [midcom-db](midcom-db), which refers to 1.x versions.
 
 The most recent MidCOM release is the 8.09 LTS series, which will be supported until 2013. The [OpenPSA framework](OpenPSA_framework "wikilink") was forked from MidCOM in November 2010 at the Midgard developer meeting and is developed independently since then.
 
@@ -31,27 +31,22 @@ OpenPSA 9.0 libraries and applications are installable via [Composer](https://ge
 
 MidCOM versions between 2.6.0 and 8.09 are available as [PEAR](PEAR "wikilink") packages to ease installation and tracking dependencies. The installation can be triggered from [Datagard](Datagard "wikilink"), additional packages can be installed from the command line. To enable MidCOM for a specific website, one can create a new [Host](Hosts "wikilink") with [Midgard Sitewizard](Midgard_Sitewizard "wikilink") or modify the respective [Page Elements](Page_Elements "wikilink") for an existing Host. If you choose the manual installation, the MidCOM root [Topic](Topics "wikilink") must be enabled in a [Host](Hosts "wikilink")'s [Root Page](Root_Page "wikilink"), usually in [code-global](code-global "wikilink") or [code-init](code-init "wikilink"). Furthermore, a link to the `static` directory, which is usually called [midcom-static](midcom-static "wikilink"), must be acessible to Apache from the Virtual Host's DocumentRoot.
 
-See also [Troubleshooting] for typical installation problems
+See also [Troubleshooting](Troubleshooting) for typical installation problems
 
 Configuration
 -------------
 
 MidCOM site configuration is saved in the [Page Element](Page_Elements "wikilink") [code-init](code-init "wikilink"). Many of the config options are also accessible via the Toolbar. See [MidCOM Configuration](MidCOM_Configuration "wikilink") for an overview of config options.
 
-The components can be configured per [Sitegroup] in a special [Snippetdir](Snippetdirs "wikilink") called [sitegroup-config]. To configure a Component, a [Subsnippetdir](Subsnippetdirs "wikilink") with the name of the component has to be created. Alternatively, global component configuration can be done in [Asgard](Asgard "wikilink"). Configuration on a per-[Topic](Topics "wikilink")-level can be done in a [MidCOM Toolbar](MidCOM_Toolbars "wikilink"). See [MidCOM Component Configuration](MidCOM_Component_Configuration "wikilink") for details.
+The components can be configured in a special [Snippetdir](Snippetdirs "wikilink") called [sitegroup-config](sitegroup-config). To configure a Component, a [Subsnippetdir](Subsnippetdirs "wikilink") with the name of the component has to be created. Alternatively, global component configuration can be done in [Asgard](Asgard "wikilink"). Configuration on a per-[Topic](Topics "wikilink")-level can be done in a [MidCOM Toolbar](MidCOM_Toolbars "wikilink"). See [MidCOM Component Configuration](MidCOM_Component_Configuration "wikilink") for details.
 
 ### Administration
 
 Most administration tasks are handled from the [MidCOM Toolbars](MidCOM_Toolbars "wikilink"), which dynamically load a number of plugins to control different aspects of the MidCOM system, for example:
 
+[midcom.admin.folder](midcom.admin.folder) - [Topic](Topics "wikilink") management
 
-[midcom.admin.babel] - Localization of system messages
-
-[midcom.admin.folder] - [Topic](Topics "wikilink") management
-
-[midcom.admin.settings] - Site-wide settings
-
-[no.bergfald.rcs] - RCS system
+[midcom.admin.rcs](midcom.admin.rcs) - RCS system
 
 For MidCOM versions starting at 2.8., [Asgard](Asgard_2 "wikilink"), provided by [midgard.admin.asgard](midgard.admin.asgard "wikilink") unifies many of these admin features and provides a generic MidCOM object editor.
 
