@@ -1,14 +1,13 @@
-[MidCOM](MidCOM "wikilink") (short for "[Midgard](Midgard "wikilink") Component Framework") is an Open Source Content Management Framework written in PHP. It provides a number of [services](MidCOM_Services "wikilink") covering areas like [authentication](midcom.services.auth "wikilink"), [user notification](midcom.services.uimessages "wikilink") and [revision control](midcom.services.rcs "wikilink") for developers to use in their applications which can be written as [MidCOM Components](MidCOM_Components "wikilink").
+[MidCOM](MidCOM "wikilink") (short for "[Midgard](Midgard "wikilink") Component Framework") is an Open Source Content Management Framework written in PHP. It provides a number of [services](MidCOM_Services "wikilink") (like [authentication](midcom.services.auth "wikilink"), [user notification](midcom.services.uimessages "wikilink") and [revision control](midcom.services.rcs "wikilink")), a database abstraction layer (DBA) around Midgard objects and an interface for writing modules in the form of [MidCOM Components](MidCOM_Components "wikilink").
 
-For content editors, WYSIWYG editors like [TinyMCE](TinyMCE "wikilink") and [jQuery](jQuery "wikilink")-based [Datamanager2](MidCOM_Datamanager "wikilink") widgets facilitate content editing on the actual website. Many more [MidCOM Features](MidCOM_Features "wikilink") are described in a separate article.
+For content management, WYSIWYG editors like [TinyMCE](TinyMCE "wikilink") and [jQuery](jQuery "wikilink")-based [Datamanager2](MidCOM_Datamanager "wikilink") widgets facilitate content editing on the actual website. Many more [MidCOM Features](MidCOM_Features "wikilink") are described in a separate article.
 
 Development
 -----------
 
-MidCOM contains a number of additions to the standard [Midgard](Midgard "wikilink") functionality. For example, the [Style Engine](MidCOM_Style_Engine "wikilink") expands the functionality offered by Midgard quite a bit ([Templating in MidCOM](Templating_in_MidCOM "wikilink") offers an overview of the possibilities). [MidCOM URL Methods](MidCOM_URL_Methods "wikilink") allow you to embed commands into request URLs. MidCOM provides a [Database Abstraction Layer](MidCOM_Database_Abstraction_Layer "wikilink") that wraps [MgdSchema](MgdSchema "wikilink") and makes it available to Component developers.
+MidCOM uses the [Midgard](Midgard "wikilink") API via a [Database Abstraction Layer](MidCOM_Database_Abstraction_Layer "wikilink") for most DB access with [MgdSchema](MgdSchema "wikilink") based entities. It offers a [Style Engine](MidCOM_Style_Engine "wikilink") for rendering ([templates](Templating_in_MidCOM "wikilink"). Routing is component and topic-based and can be extended with [MidCOM URL Methods](MidCOM_URL_Methods "wikilink") to embed commands into request URLs.
 
 See also:
-
 
 [MidCOM Constants](MidCOM_Constants "wikilink")
 
