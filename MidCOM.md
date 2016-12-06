@@ -36,19 +36,19 @@ See also [Troubleshooting](Troubleshooting) for typical installation problems
 Configuration
 -------------
 
-MidCOM site configuration is saved in the [Page Element](Page_Elements "wikilink") [code-init](code-init "wikilink"). Many of the config options are also accessible via the Toolbar. See [MidCOM Configuration](MidCOM_Configuration "wikilink") for an overview of config options.
+MidCOM site configuration is saved in the [Page Element](Page_Elements) [code-init](code-init). Many of the config options are also accessible via the Toolbar. See [MidCOM Configuration](MidCOM_Configuration) for an overview of config options.
 
-The components can be configured in a special [Snippetdir](Snippetdirs "wikilink") called [sitegroup-config](sitegroup-config). To configure a Component, a [Subsnippetdir](Subsnippetdirs "wikilink") with the name of the component has to be created. Alternatively, global component configuration can be done in [Asgard](Asgard "wikilink"). Configuration on a per-[Topic](Topics "wikilink")-level can be done in a [MidCOM Toolbar](MidCOM_Toolbars "wikilink"). See [MidCOM Component Configuration](MidCOM_Component_Configuration "wikilink") for details.
+The components can be configured in a special [Snippetdir](Snippetdirs) called [sitegroup-config](sitegroup-config). To configure a Component, a [Subsnippetdir](Subsnippetdirs) with the name of the component has to be created. Alternatively, global component configuration can be done in [Asgard](Asgard). Configuration on a per-[Topic](Topics)-level can be done in a [MidCOM Toolbar](MidCOM_Toolbars). See [MidCOM Component Configuration](MidCOM_Component_Configuration) for details.
 
 ### Administration
 
-Most administration tasks are handled from the [MidCOM Toolbars](MidCOM_Toolbars "wikilink"), which dynamically load a number of plugins to control different aspects of the MidCOM system, for example:
+Most administration tasks are handled from the [MidCOM Toolbars](MidCOM_Toolbars), which dynamically load a number of plugins to control different aspects of the MidCOM system, for example:
 
-[midcom.admin.folder](midcom.admin.folder) - [Topic](Topics "wikilink") management
+[midcom.admin.folder](midcom.admin.folder) - [Topic](Topics) management
 
 [midcom.admin.rcs](midcom.admin.rcs) - RCS system
 
-For MidCOM versions starting at 2.8., [Asgard](Asgard_2 "wikilink"), provided by [midgard.admin.asgard](midgard.admin.asgard "wikilink") unifies many of these admin features and provides a generic MidCOM object editor.
+For MidCOM versions starting at 2.8., [Asgard](Asgard), unifies many of these admin features and provides a generic MidCOM object editor.
 
 Weblinks
 --------
