@@ -6,9 +6,9 @@ By default, the following privileges are available:
 
 ### Midgard Core Privileges
 
-These privileges are part of the [MidCOM Database Abstraction Layer](MidCOM_Database_Abstraction_Layer) (MidCOM DBA) and are available to all [MgdSchema](MgdSchema) based objects. They will move into the core level eventually, but for the time being MidCOM will control them. .
+These privileges are part of the [MidCOM Database Abstraction Layer](MidCOM_Database_Abstraction_Layer) (MidCOM DBA) and are available to all [MgdSchema](MgdSchema) based objects.
 
--   **midgard:read** controls read access to the object, if denied, you cannot load the object from the database. This privilege is granted by default, and supercedes the current ViewerGroups implementation.
+-   **midgard:read** controls read access to the object, if denied, you cannot load the object from the database. This privilege is granted by default.
 -   **midgard:update** controls updating of objects. Be aware that you need to be able to read the object before updating it, it is granted by default only for owners.
 -   **midgard:delete** controls deletion of objects. Be aware that you need to be able to read the object before updating it, it is granted by default only for owners.
 -   **midgard:create** allows you to create new content objects as childs on whatever content object that you have the create privilege for. This means you can create an [Article](Articles) if and only if you have create permission for either the parent Article (if you create a so-called 'reply article') or the parent [Topic](Topics), it is granted by default only for owners.
