@@ -1,11 +1,11 @@
-[MidCOM](MidCOM) (short for "[Midgard](Midgard) Component Framework") is an Open Source Content Management Framework written in PHP. It provides a number of [services](MidCOM_Services "wikilink") (like [authentication](midcom.services.auth "wikilink"), [user notification](midcom.services.uimessages "wikilink") and [revision control](midcom.services.rcs "wikilink")), a database abstraction layer (DBA) around Midgard objects and an interface for writing modules in the form of [MidCOM Components](MidCOM Components).
+[MidCOM](MidCOM) (short for "[Midgard](Midgard) Component Framework") is a framework for developing web applications and content management systems. It provides a number of [services](MidCOM_Services) (like [authentication](midcom.services.auth), [user notification](midcom.services.uimessages) and [revision control](midcom.services.rcs)), a database abstraction layer (DBA) around Midgard objects and an interface for writing modules in the form of [MidCOM Components](MidCOM Components).
 
-For content management, WYSIWYG editors like TinyMCE and jQuery-based [Datamanager2](MidCOM_Datamanager "wikilink") widgets facilitate content editing on the actual website. Many more [MidCOM Features](MidCOM_Features "wikilink") are described in a separate article.
+For content management, WYSIWYG editors like TinyMCE and jQuery-based [Datamanager2](MidCOM_Datamanager) widgets facilitate content editing on the actual website. Many more [MidCOM Features](MidCOM_Features) are described in a separate article.
 
 Development
 -----------
 
-MidCOM uses the [Midgard](Midgard) API via a [Database Abstraction Layer](MidCOM_Database_Abstraction_Layer "wikilink") for most DB access with [MgdSchema](MgdSchema) based entities. It offers a [Style Engine](MidCOM_Style_Engine "wikilink") for rendering ([templates](Templating_in_MidCOM "wikilink"). Routing is component and topic-based and can be extended with [MidCOM URL Methods](MidCOM_URL_Methods "wikilink") to embed commands into request URLs.
+MidCOM uses the [Midgard](Midgard) API via a [Database Abstraction Layer](MidCOM_Database_Abstraction_Layer) for most DB access with [MgdSchema](MgdSchema) based entities. It offers a [Style Engine](MidCOM_Style_Engine) for rendering ([templates](Templating_in_MidCOM). Routing is component and topic-based and can be extended with [MidCOM URL Methods](MidCOM_URL_Methods) to embed commands into request URLs.
 
 See also:
 
