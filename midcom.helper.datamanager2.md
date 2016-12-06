@@ -25,12 +25,11 @@ Widgets can be used in any forms or views by specifying the widget for one field
 - [photo](midcom_helper_datamanager2_widget_photo) - Specialized image widget with support for EXIF operations
 - [simpledate](midcom_helper_datamanager2_widget_simpledate) - date widget consisting of three dropdowns
 - [simpleposition](midcom_helper_datamanager2_widget_simpleposition) - Simple [Geopositioning](Geopositioning) widget
-- [table](midcom_helper_datamanager2_widget_table) - disabled
-- [video](midcom_helper_datamanager2_widget_video) - Video/screenshot widget
 
 #### Javascript Widgets
 
-- [fckeditor](midcom_helper_datamanager2_widget_cfckeditor) - [FCKeditor](FCKeditor) WYSIWYG HTML widget
+- [tinymce](midcom_helper_datamanager2_widget_tinymce) - TinyMCE widget
+- [codemirror](midcom_helper_datamanager2_widget_codemirror) - CodeMirror widget
 - [privilegecheckbox](midcom_helper_datamanager2_widget_privilegecheckbox) - manages [MidCOM ACL](MidCOM_ACL) [Privileges](Privileges) with checkboxes
 - [autocomplete](midcom_helper_datamanager2_widget_autocomplete) - search-based selector
 
