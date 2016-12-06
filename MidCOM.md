@@ -55,17 +55,10 @@ Weblinks
 
 <https://github.com/flack/openpsa> - github repository (9.0 series)
 
-<!-- -->
+<http://api.openpsa2.org/> - API documentation
 
-
-[|Content production with MidCOM](http://www.midgard-project.org/midcom-permalink-ded2437586408cd03cd4582ba45b91f2)
+[Content production with MidCOM](http://www.midgard-project.org/midcom-permalink-ded2437586408cd03cd4582ba45b91f2)
 
 <http://www.midgard-project.org/documentation/midcom/> - The main MidCOM documentation page
 
-<http://www.midgard-project.org/api-docs/midcom/8.09/> - MidCOM API documentation
-
-<http://ragnaroek.pear.midgard-project.org/> - MidCOM PEAR channel
-
 <http://trac.midgard-project.org> - developer services (8.09 series)
-
-<http://gforge.nehmer.net/projects/midcom/> - developer services (2.6 era)
