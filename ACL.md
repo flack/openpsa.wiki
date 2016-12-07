@@ -1,6 +1,6 @@
-[MidCOM](MidCOM) versions newer than 2.4 provide Access Control Lists where privileges can be assigned to users or content objects. The [MidCOM Service](MidCOM_Services) [midcom.services.auth](midcom.services.auth) holds the necessary functionality. The [MidCOM Component](MidCOM_Components) [midcom.admin.acl](midcom.admin.acl) provides an editor for privileges.
+[MidCOM](MidCOM) supports Access Control Lists where privileges can be assigned to users or content objects. The [Service](Services) [midcom.services.auth](midcom.services.auth) holds the necessary functionality. The [component](Components) [midcom.admin.acl](midcom.admin.acl) provides an editor for privileges.
 
-Privileges can be assigned to [Groups](Groups), [Persons](Persons) and magic assignees, like 'EVERYONE', 'ANONYMOUS' or 'USERS'. The [MidCOM DBA](MidCOM_DBA) method `get_class_magic_default_privileges` can be used to set default privileges for all objects of a DBA type.
+Privileges can be assigned to [[Groups]], [[Persons]] and magic assignees, like 'EVERYONE', 'ANONYMOUS' or 'USERS'. The [MidCOM DBA](MidCOM_DBA) method `get_class_magic_default_privileges` can be used to set default privileges for all objects of a DBA type.
 
 By default, the following privileges are available:
 
