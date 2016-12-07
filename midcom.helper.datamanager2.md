@@ -1,4 +1,4 @@
-This [Purecode Component](MidCOM_Purecode_Components) holds the second generation of the [MidCOM Datamanager](MidCOM_Datamanager) available since [[MidCOM]] 2.5. It is configurable via [Datamanager Schemas](Datamanager Schemas).
+This [Purecode Component](Purecode Components) holds the second generation of the [[Datamanager]]. It is configurable via [Datamanager Schemas](Datamanager Schemas).
 
 ### Widgets
 
@@ -28,7 +28,7 @@ Widgets can be used in any forms or views by specifying the widget for one field
 
 - [tinymce](midcom_helper_datamanager2_widget_tinymce) - TinyMCE widget
 - [codemirror](midcom_helper_datamanager2_widget_codemirror) - CodeMirror widget
-- [privilegecheckbox](midcom_helper_datamanager2_widget_privilegecheckbox) - manages [MidCOM ACL](MidCOM_ACL) [Privileges](Privileges) with checkboxes
+- [privilegecheckbox](midcom_helper_datamanager2_widget_privilegecheckbox) - manages [[ACL]] [[Privileges]] with checkboxes
 - [autocomplete](midcom_helper_datamanager2_widget_autocomplete) - search-based selector
 
 #### AJAX widgets
@@ -38,8 +38,7 @@ Widgets can be used in any forms or views by specifying the widget for one field
 
 ### Types
 
-Datamanager2 supports a number of types (those were called datatypes in DM1), each of which is defined is a class in the package [midcom.helper.datamanager2](midcom.helper.datamanager2).
-
+Datamanager2 supports a number of types, each of which is defined is a class extending `midcom_helper_datamanager2_type`.
 
 - [blobs](midcom_helper_datamanager2_type_blobs) - files
 - [boolean](midcom_helper_datamanager2_type_boolean)
