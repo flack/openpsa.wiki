@@ -1,11 +1,11 @@
-[[MidCOM]]'s Database Abstraction Layer (DBA) provides an interface to [[MgdSchema]] functionality of the [[Midgard]] storage backend. They are part of the [MidCOM Base Classes](MidCOM_Base_Classes) an act like a wrapper and provide Midgard functionality to the MidCOM framework.
+The Database Abstraction Layer (DBA) is a wrapper around [[MgdSchema]] objects which provides [[MidCOM]] functionality to [[Midgard]] objects. Internally, this is done by the [[midcom_core_dbaobject]] baseclass that acts as a decorator.
 
-Internally, this is implemented with the [[midcom_core_dbaobject]] base class that acts as a decorator to Midgard objects. DBA classes have to extend this base class to get a PHP object representing the database table row.
+Another important part of this layer is [[midcom_core_querybuilder]], which provides query access to the storage backend.
 
 Main Features
 -------------
 
-One important part of this layer is [[midcom_core_querybuilder]], which provides access to the storage backend. In all DBA-based classes, methods like `new_query_builder()` and functionality like the [MidCOM ACL](MidCOM_ACL) system is automatically available.
+DBA classes must extend `midcom_core_dbaobject`, which provides methods like `new_query_builder()` and integrations with [[ACL]] and other [[MidCOM Services]]. 
 
 There are also a number of event handlers that are automatically triggered when a DBA object is updated, created or deleted. One of them is called before the operation, another one after it is completed. For deletion, they look like this:
 
@@ -24,7 +24,7 @@ public function _on_deleted()
 }
 ```
 
-Apart from these methods, the more generic [MidCOM Watches](MidCOM_Watches) allow a Component (or the MidCOM core) to react to changes done to other objects as well, for example a [Midgard Replicator](Midgard_Replicator) run can be triggered when an object is updated or deleted.
+Apart from these methods, the more generic [[MidCOM Watches]] allow a component to react to changes done to other objects as well, for example a [[Midgard Replicator]] run can be triggered when an object is updated or deleted. 
 
 Example
 -------
@@ -56,13 +56,11 @@ A small howto from the midgard-users forum:
 4.  stop apache
 5.  run [midgard-schema](midgard-schema) database_name to get the SQL imported and then metadata etc columns added
 6.  start apache
-7.  in `manifest.inc` add 'class_definitions' =\> Array('midcom_dba_classes.inc'),
-8.  edit/create file `midcom_dba_classes.inc` (in the config directory. See the following example of a class
+7.  in `manifest.inc` add
 
 ``` php
-array(
-    'table' => 'org_routamc_positioning_location',
-    'midcom_class_name' => 'org_routamc_positioning_location_dba'
+'class_mapping' => array(
+    'org_routamc_positioning_location' => 'org_routamc_positioning_location_dba'
 ),
 ```
 
