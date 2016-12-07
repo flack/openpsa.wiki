@@ -14,7 +14,7 @@ To create NAP [[Leaves]] for Components, on has to overwrite the `get_leaves` me
 Caveats
 -------
 
-In [[Topics]] with many [[Articles]](Articles), like a [net.nehmer.blog] with hundreds of entries can make the NAP tree very large and thus causes long loading times.
+In [[Topics]] with many [[Articles]](Articles), like a [net.nehmer.blog](net.nehmer.blog) with hundreds of entries can make the NAP tree very large and thus causes long loading times.
 
 Links
 --------
