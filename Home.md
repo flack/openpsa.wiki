@@ -1,8 +1,5 @@
 Welcome to the openpsa wiki!
 
-This documentation is very much a work in progress, and pull requests
-are welcome!
-
 ## Overview
 
 While casually browsing the repository, you may have noticed that
