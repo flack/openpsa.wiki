@@ -12,6 +12,22 @@ that can be included in other code (like the [commenting
 system](net.nehmer.comments)), or that is accessible via the browser
 (like the on-site administration tools).
 
+
+Filesystem Layout
+-----------------
+These are the folders/files you will typically encounter in components:
+
+- `config/` - holds the component configuration, manifest, and potentially Datamanager schemas
+- `cron/` - holds the component's cron jobs, if any
+- `documentation/` - contains the component's documentation
+- `handler/` - contains the request handler classes
+- `locale/` - contains localization databases
+- `midcom/` - contains the component interface class
+- `style/` - contains the component's default templates
+- `navigation.php` - integration into Midcom NAP
+- `viewer.php` - baseclass for request handling
+
+
 Component Installation
 ----------------------
 
