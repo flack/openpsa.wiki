@@ -12,20 +12,28 @@ that can be included in other code (like the [commenting
 system](net.nehmer.comments)), or that is accessible via the browser
 (like the on-site administration tools).
 
+### Structure of a MidCOM Component
 
-Filesystem Layout
------------------
 These are the folders/files you will typically encounter in components:
 
-- `config/` - holds the component configuration, manifest, and potentially Datamanager schemas
-- `cron/` - holds the component's cron jobs, if any
-- `documentation/` - contains the component's documentation
-- `handler/` - contains the request handler classes
-- `locale/` - contains localization (l10n) databases
-- `midcom/` - contains the component interface class
-- `style/` - contains the component's default templates
+- `config/` contains the [Component
+Manifest](MidCOM_Component_Manifest), a config file, and optionally the default [Datamanager
+Schemas](Datamanager_Schemas),
+- `cron/` holds the component's cron jobs, if any
+- `documentation/` contains the component's documentation
+- `exec/` for scripts called with the [MidCOM URL
+Method](MidCOM_URL_Methods) `midcom-exec-`
+- `handler/` contains the request handler classes
+- `locale/` contains files with the defined localization strings
+- `midcom/` contains the component interface class
+- `static/` contains static files which are copied to `midcom-static`
+during installation
+- `style/` contains the Component's default [Style
+Elements](Style_Elements)
 - `navigation.php` - integration into Midcom NAP
 - `viewer.php` - baseclass for request handling
+
+Apart from `config/` and `midcom/`, all entries are optional (depending on component type and required functionality)
 
 
 Component Installation
@@ -106,29 +114,6 @@ midcom::get()->componentloader->load('net.nehmer.static');
 //purecode components:
 midcom::get()->componentloader->load_library('midcom.admin.folder');
 ```
-
-### Structure of a MidCOM Component
-
-Each Component contains the following directories:
-
--   **config** contains the default [Datamanager
-Schemas](Datamanager_Schemas) and the [MidCOM Component
-Manifest](MidCOM_Component_Manifest) and a config file
--   **documentation**
--   **handler** contains the handler classes
--   **locale** contains files with the defined localization strings
--   **midcom** contains the interface definition
--   **style** contains the Component's default [Style
-Elements](Style_Elements)
-
-optional directories:
-
--   **callbacks** for callback functions (e.g. form validation callbacks)
--   **cron**' for scripts called from cron
--   **exec** for scripts called with the [MidCOM URL
-Method](MidCOM_URL_Methods) `midcom-exec-`
--   **static** contains static files which are copied to `midcom-static`
-during installation
 
 ### Namespacing
 
