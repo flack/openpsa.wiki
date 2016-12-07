@@ -33,7 +33,7 @@ Substyles
 
 ### midcom-substyle
 
-The Topic's Style can be overwritten with a [Substyle](Substyles). This can be done by explicitly naming a Substyle as a parameter for the [MidCOM URL Method](MidCOM_URL_Methods) `substyle`. This URL method also works when used together with [[dynamic_load]], enabling a Component to load content from another Component with a Style specific to this context.
+The Topic's Style can be overwritten with a [Substyle](Substyles). This can be done by explicitly naming a Substyle as a parameter for the [MidCOM URL Method](MidCOM_URL_Methods) `substyle`. This URL method also works when used together with [[dynamic_load]], enabling a Component to load content from another component with a Style specific to this context.
 
 **Example**
 
