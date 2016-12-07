@@ -21,7 +21,7 @@ These are the folders/files you will typically encounter in components:
 - `cron/` - holds the component's cron jobs, if any
 - `documentation/` - contains the component's documentation
 - `handler/` - contains the request handler classes
-- `locale/` - contains localization databases
+- `locale/` - contains localization (l10n) databases
 - `midcom/` - contains the component interface class
 - `style/` - contains the component's default templates
 - `navigation.php` - integration into Midcom NAP
