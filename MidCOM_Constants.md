@@ -1,6 +1,4 @@
-Constants for the [MidCOM](MidCOM) System.
-
-A list of known Constants (some might be out of date, some are not yet in the stable version):
+Constants for the [[MidCOM]] System.
 
 ### MidCOM Default Error Codes
 
@@ -10,9 +8,9 @@ A list of known Constants (some might be out of date, some are not yet in the st
 -   MIDCOM_ERRAUTH - HTTP 403, Unauthorized access, please authorize
 -   MIDCOM_ERRCRIT - HTTP 500, Critical internal error
 
-### [MidCOM](MidCOM_Navigation_Access_Point_System) URL Information Constants
+### [MidCOM NAP](MidCOM_Navigation_Access_Point_System) URL Information Constants
 
-They are used to index the Property arrays returned by the NAP classes and within the midcom_helper__basicav code to deduce the status of the navigation elements. Please see [MidCOM NAP Constants](MidCOM_NAP_Constants) for details.
+They are used to index the Property arrays returned by the NAP classes and within the midcom_helper__basicav code to deduce the status of the navigation elements. Please see [[MidCOM NAP Constants]] for details.
 
 ### Component Context Keys
 
