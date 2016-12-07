@@ -11,9 +11,9 @@ There are different options for displaying toolbars. The standard is to have a c
 Structure
 ---------
 
-The centralized toolbar is divided into three submenus, Page, Folder and Website. Page holds options for the current content object (like access to the [RCS](no.bergfald.rcs), [ACL](MidCOM_ACL) and [Metadata](Metadata) systems, to Content Approval as well as edit and delete links). Folder holds options for the current [Topic](Topics) (controlled by [midcom.admin.folder](midcom.admin.folder)), while Website contains global options (like Logout, Cache Invalidation, Site Settings)
+The centralized toolbar is divided into three submenus, Page, Folder and Website. Page holds options for the current content object (like access to the [RCS](no.bergfald.rcs), [[ACL]] and [[Metadata]] systems, to content approval as well as edit and delete links). Folder holds options for the current [Topic](Topics) (controlled by [[midcom.admin.folder]]), while Website contains global options (like Logout and Cache Invalidation)
 
 Types
 -----
 
-There are different modes the Toolbars can operate in, for example the centralized toolbar, the view and node toolbars and the [Asgard](Asgard) Toolbar
+There are different modes the toolbars can operate in, for example the centralized toolbar, the view and node toolbars and the [[Asgard]] toolbar
