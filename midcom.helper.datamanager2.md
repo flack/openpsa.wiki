@@ -57,5 +57,5 @@ Datamanager2 supports a number of types, each of which is defined is a class ext
 - [select](midcom_helper_datamanager2_type_select)
 - [table](midcom_helper_datamanager2_type_table) - disabled
 - [tags](midcom_helper_datamanager2_type_tags) - [net.nemein.tag](net.nemein.tag) objects
-- [text](midcom_helper_datamanager2_type_text) - text based inputs. Uses [HTMLPurifier](HTMLPurifier) for input validation
+- [text](midcom_helper_datamanager2_type_text) - text based inputs. Uses [[HTMLPurifier]] for input validation
 - [unixdate](midcom_helper_datamanager2_type_unixdate)
