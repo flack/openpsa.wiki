@@ -1,1 +1,1 @@
-Attachments are the database representation of files like images or PDF documents, which are stored in the [Blobs](Blobs) directory. They are based on the [MgdSchema](MgdSchema) `midgard_attachment`
+Attachments are the database representation of files like images or PDF documents, which are stored in the [[Blobs]] directory. They are based on the [[MgdSchema]] `midgard_attachment`
