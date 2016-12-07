@@ -1,9 +1,9 @@
-This [MidCOM Service](MidCOM_Services) is included in [MidCOM](MidCOM) versions 2.6 and later. It supercedes the [MidCOM AIS](MidCOM_AIS) interface and provides on-site administration. [MidCOM Components](MidCOM Components) can use hooks to include custom commands into the menus. An interface to [midcom.services.toolbars](midcom.services.toolbars) is included into the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal).
+This [MidCOM Service](MidCOM_Services) provides on-site administration. [[Components]] can use hooks to include custom commands into the menus. An interface to [[midcom.services.toolbars]] is included into the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal).
 
 To use the on-site administration interface, the follwoing code should be include into one of the [Root Style's](Root_Style) [Elements](Style_Elements):
 
 ```php
-$_MIDCOM->toolbars->show();
+midcom::get()->toolbars->show();
 ```
 
 There are different options for displaying toolbars. The standard is to have a centralized, floating toolbar which combines all options available to the current user in the given path. You can also split this into HTML-only toolbars (currently, there is a view and a node toolbar)
