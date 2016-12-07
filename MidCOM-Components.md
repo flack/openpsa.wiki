@@ -88,7 +88,7 @@ available in the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal):
 //regular components:
 midcom::get()->componentloader->load('net.nehmer.static');
 //purecode components:
-midcom::get()->load_library('midcom.admin.folder');
+midcom::get()->componentloader->load_library('midcom.admin.folder');
 ```
 
 ### Structure of a MidCOM Component
