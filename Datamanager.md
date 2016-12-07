@@ -1,4 +1,4 @@
-[[MidCOM]]'s Datamanager (usually abbreviated as DM) is a [library](MidCOM_Purecode_Components) used for automatic form rendering and the display of the associated data. It handles the conversion to and from storage (usually [MidCOM DBA](MidCOM_DBA) objects), allows for validation, locking and a number of other features, like the built-in RCS service. The (outgoing) current version is available in [midcom.helper.datamanager2](midcom.helper.datamanager2).
+[[MidCOM]]'s Datamanager (usually abbreviated as DM) is a [library](Purecode Components) used for automatic form rendering and the display of the associated data. It handles the conversion to and from storage (usually [MidCOM DBA](MidCOM DBA) objects), allows for validation, locking and a number of other features, like the built-in RCS service. The (outgoing) current version is available in [[midcom.helper.datamanager2]].
 
 Usage
 -----
@@ -9,9 +9,7 @@ The schema files are used to render forms, but also to create content objects fo
 
 Features include:
 
-- [Datamanager2 Schemas](Datamanager2_Schemas) for the data structure definition.
+- [[Datamanager Schemas]] for the data structure definition.
 - QuickForm methods can be used to customize the form rendering.
 - [AJAX On-Site Editing](AJAX_On-Site_Editing)
 - Custom callbacks can be defined for filtering, executed by QuickForm
-
-support for [MidCOM ACL](MidCOM_ACL)
