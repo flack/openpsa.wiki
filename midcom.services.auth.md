@@ -1,11 +1,11 @@
-This class holds methods which help dealing with authentication and [ACL] handling. They can be acessed from elements vie the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal) in the following form:
+This class holds methods which help dealing with authentication and [[ACL]] handling. They can be acessed from elements vie the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal) in the following form:
 
 ``` php
 midcom::get()->auth->require_valid_user();
 midcom::get()->auth->can_do('midgard:create', $object);
 ```
 
-[MidCOM] uses a system of privileges which are defined in [midcom_core_privilege](midcom_core_privilege). These may be checked or changed with various methods.
+[[MidCOM]] uses a system of privileges which are defined in [[midcom_core_privilege]]. These may be checked or changed with various methods.
 
 Available Methods
 -----------------
@@ -19,14 +19,14 @@ Available Methods
 -   get_all_vgroups
 -   get_assignee
 -   get_default_privileges
--   **get_group** - expects an ID and returns a [midcom_core_group] object
--   **get_midgard_group_by_name** expects a name and returns a [midcom_core_group] Object
+-   **get_group** - expects an ID and returns a [[midcom_core_group]] object
+-   **get_midgard_group_by_name** expects a name and returns a [[midcom_core_group]] Object
 -   get_owner_default_privileges
 -   get_privileges
--   **get_user** - requires a valid ID or [GUID](GUIDs) and returns a [midcom_core_user] object
--   **get_user_by_name** - requires a valid username and returns a [midcom_core_user] object
+-   **get_user** - requires a valid ID or [GUID](GUIDs) and returns a [[midcom_core_user]] object
+-   **get_user_by_name** - requires a valid username and returns a [[midcom_core_user]] object
 -   initialize
--   **is_group_member** - requires a [midcom_core_group] object or a string identifying the [Group](Groups) and optionally a [midcom_core_user] object
+-   **is_group_member** - requires a [[midcom_core_group]] object or a string identifying the [Group](Groups) and optionally a [[midcom_core_user]] object
 -   is_valid_user
 -   logout
 -   midcom_services_auth
@@ -39,7 +39,7 @@ Available Methods
 -   require_do
 -   require_group_member
 -   require_user_do
--   **[require_valid_user]**
+-   **[[require_valid_user]]**
 -   require_write
 -   show_login_form
 -   show_login_page
