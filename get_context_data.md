@@ -18,7 +18,7 @@ Component Context Keys
 -   MIDCOM_CONTEXT_REQUESTTYPE: The type of the current request.
 -   MIDCOM_CONTEXT_ROOTTOPIC: The root topic object used to process this request.
 -   MIDCOM_CONTEXT_CONTENTTOPIC: The [Topic](Topics) object displayed in this request.
--   MIDCOM_CONTEXT_COMPONENT: The name of the [MidCOM component](MidCOM Components) handling this request.
+-   MIDCOM_CONTEXT_COMPONENT: The name of the [component](Components) handling this request.
 -   MIDCOM_CONTEXT_OUTPUT: The HTML Data emitted by the component's run.
 -   MIDCOM_CONTEXT_NAP: The [MidCOM NAP](MidCOM_Navigation_Access_Point_System) Interface Class responsible for this context.
 -   MIDCOM_CONTEXT_PAGETITLE: The Title of the current web page
