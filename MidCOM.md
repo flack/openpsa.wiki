@@ -3,7 +3,7 @@ for developing web applications and content management systems. It
 provides a number of [services](MidCOM_Services), a [database
 abstraction layer](MidCOM_Database_Abstraction_Layer) (DBA for short)
 around Midgard objects and an interface for writing modules in the form
-of [MidCOM Components](MidCOM Components).
+of [[Components]].
 
 MidCOM offers a [Style Engine](MidCOM_Style_Engine) for rendering
 [templates](Templating_in_MidCOM). Routing is component and
@@ -53,7 +53,7 @@ History
 
 MidCOM was originally developed separate from the [Midgard](Midgard)
 core, but was later included in the standard distribution. Before
-[MidCOM 2.0](MidCOM_2.0), MidCOM's functionality was stored in a MySQL
+version 2.0, MidCOM's functionality was stored in the
 database, starting from version 2.0, it is stored in the file system.
 `midcom-fs` is the designation for current versions, as opposed to
 `midcom-db`, which refers to 1.x versions.
