@@ -1,14 +1,14 @@
 [[MidCOM]] (short for "[[Midgard]] Component Framework") is a framework
 for developing web applications and content management systems. It
 provides a number of [services](MidCOM_Services), a [database
-abstraction layer](MidCOM_Database_Abstraction_Layer) (DBA for short)
+abstraction layer](MidCOM DBA) (DBA for short)
 around Midgard objects and an interface for writing modules in the form
 of [[Components]].
 
-MidCOM offers a [Style Engine](MidCOM_Style_Engine) for rendering
-[templates](Templating_in_MidCOM). Routing is component and
-[topic](Topics)-based and can be extended with [MidCOM URL
-Methods](MidCOM_URL_Methods) to embed commands into request URLs. Many
+MidCOM offers a [[Style Engine]] for customizing
+output. Routing is component and
+[topic](Topics)-based and can be extended with [[MidCOM URL
+Methods]] to embed commands into request URLs. Many
 more [MidCOM Features](MidCOM_Features) are described in a separate article.
 
 See also:
@@ -21,13 +21,10 @@ See also:
 
 Configuration
 -------------
-
-MidCOM site configuration is saved in the [Page Element](Page_Elements)
-[code-init](code-init). Many of the config options are also accessible
-via the Toolbar. See [MidCOM Configuration](MidCOM_Configuration) for an
+See [MidCOM Configuration](MidCOM_Configuration) for an
 overview of config options.
 
-The components can be configured in a special [Snippetdir](Snippetdirs)
+Components can be configured in a special [Snippetdir](Snippetdirs)
 called [sitegroup-config](sitegroup-config). To configure a Component, a
 [Subsnippetdir](Subsnippetdirs) with the name of the component has to be
 created. Alternatively, global component configuration can be done in
