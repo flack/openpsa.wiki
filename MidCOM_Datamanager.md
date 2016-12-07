@@ -1,4 +1,4 @@
-[[MidCOM]]'s Datamanager (usually abbreviated as DM) is a [library](MidCOM_Purecode_Components) used for automatic form rendering and the display of the associated data. It handles the conversion to and from storage (usually [MidCOM DBA](MidCOM_DBA) objects), allows for validation, locking and a number of other features, like the built-in RCS service.
+[[MidCOM]]'s Datamanager (usually abbreviated as DM) is a [library](MidCOM_Purecode_Components) used for automatic form rendering and the display of the associated data. It handles the conversion to and from storage (usually [MidCOM DBA](MidCOM_DBA) objects), allows for validation, locking and a number of other features, like the built-in RCS service. The (outgoing) current version is available in [midcom.helper.datamanager2](midcom.helper.datamanager2).
 
 Usage
 -----
