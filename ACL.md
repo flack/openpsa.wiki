@@ -21,7 +21,7 @@ These privileges are part of the [MidCOM Database Abstraction Layer](MidCOM_Data
 ### MidCOM Core Privileges
 
 -   **midcom:approve** grants the user the right to approve or unapprove objects.
--   **midcom:component_config** grants the user access to configuration management systems in AIS. Components implementing these screens must check this privilege manually, while the midcom_baseclasses_components_request_admin baseclass does this implicitly when accessing the config screen (you still need to control toolbar links yourself), it is granted by default only for owners.
+-   **midcom:component_config** grants the user access to configuration management. Components implementing these screens must check this privilege manually, while the `midcom_baseclasses_components_handler_configuration` baseclass does this implicitly when accessing the config screen (you still need to control toolbar links yourself), it is granted by default only for owners.
 -   **midcom:isonline** is needed to see the online state of another user. It is not granted by default.
 
 Weblinks
