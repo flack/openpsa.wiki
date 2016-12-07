@@ -18,7 +18,5 @@ interfaces and functionality for developing applications
 Midgard provided a lot more functionality, which was gradually moved
 upwards to the framework level.
 
-On the technical level, OpenPSA is implemented as a set of [MidCOM
-Components](MidCOM
-Components), which makes it easy to use them separately in custom
+On the technical level, OpenPSA is implemented as a set of MidCOM [[Components]], which makes it easy to use them separately in custom
 applications, or to extend OpenPSA functionality.
