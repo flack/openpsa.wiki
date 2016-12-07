@@ -1,16 +1,16 @@
-[MidCOM](MidCOM "wikilink") URL Parameters are executed before any component processing is done. They all belong to the domain "midcom" and are executed by adding them at the beginnig of the request URL like this: midcom-$name-$value. Note: The name of the [Host](Hosts "wikilink") and of the [Page](Pages "wikilink") have to be noted in front of the URL method, the path to the component after it. From the MidCOM API documentation:
+[[MidCOM]] URL Methods are executed before any component processing is done. They all belong to the domain `midcom` and are executed by adding them at the beginnig of the request URL like this: `midcom-$name-$value`.
 
-### string substyle
+### `midcom-substyle-<string>`
 
 This will set a substyle to the current component, which is appended to the style selected by the component at the moment the component style is loaded. The methods substyle_(append|prepend)'s work on the basis of this value then.
 
 Note, that this first assignement is done between can_handle and handle, so it will serve as a basis for all component-side style switching operations.
 
-The substyle URL switch is most useful in conjunction with midcom_application::[dynamic_load](dynamic_load "wikilink")(). See also: [Templating in MidCOM](Templating_in_MidCOM "wikilink")
+The substyle URL switch is most useful in conjunction with midcom_application::[dynamic_load](dynamic_load)(). See also: [Templating in MidCOM](Templating_in_MidCOM)
 
 ### int serveattachment; GUID serveattachmentguid
 
-This pair of methods will serve the attachment denoted by the given ID/[GUID](GUID "wikilink"). It uses the default expiration time of serve_attachment (see there).
+This pair of methods will serve the attachment denoted by the given ID/[GUID](GUID). It uses the default expiration time of serve_attachment (see there).
 
 **Note:** While MidCOM only requires an ID or GUID, a filename is often appended on this URL Method for Browser compatibility. This filename doesn't have to match the name of the Attachment, as MidCOm identifies it by ID/GUID.
 
@@ -20,7 +20,7 @@ This pair will serve the code field of a snippet denoted by the given ID/GUID, s
 
 ### GUID permalink
 
-This will resolve the given GUID into the MidCOM NAP tree, relocating to the URL corresponding to the node/leaf. The Permalink can be created by using the [MidCOM Constant](MidCOM_Constants "wikilink") MIDCOM_NAV_PERMALINK of any NAP data array. Upon resolving it, MidCOM will relocate to the automatically computed MIDCOM_NAV_FULLURL.
+This will resolve the given GUID into the MidCOM NAP tree, relocating to the URL corresponding to the node/leaf. The Permalink can be created by using the [MidCOM Constant](MidCOM_Constants) MIDCOM_NAV_PERMALINK of any NAP data array. Upon resolving it, MidCOM will relocate to the automatically computed MIDCOM_NAV_FULLURL.
 
 ### string exec
 
@@ -30,7 +30,7 @@ The scripts executed need to do their own permission checks, they will work with
 
 Example: http://$host/midcom-exec-midcom/upgrade_metadata.php
 
-See available scripts at [MidCOM exec Scripts](MidCOM_exec_Scripts "wikilink")
+See available scripts at [MidCOM exec Scripts](MidCOM_exec_Scripts)
 
 ### string cache
 
@@ -43,8 +43,6 @@ May take one of the following values:
 
 ### mixed log
 
-Shows the contents of the current debuglog. You have to enable this interface by setting the [config option](MidCOM_Configuration "wikilink") log_tailurl_enable to true. Note, that this method is using the debug log path of the current MidCOM logger automatically, it is not possible to switch to another logfile dynamically due to security reasons. The parameter can be either "all" which will yield the complete log (beware of huge logfiles), or an integer, which is the number of lines counting from the file backwards you want to display (this uses the systems tail command via exec).
+Shows the contents of the current debuglog. You have to enable this interface by setting the [config option](MidCOM_Configuration) log_tailurl_enable to true. Note, that this method is using the debug log path of the current MidCOM logger automatically, it is not possible to switch to another logfile dynamically due to security reasons. The parameter can be either "all" which will yield the complete log (beware of huge logfiles), or an integer, which is the number of lines counting from the file backwards you want to display (this uses the systems tail command via exec).
 
 NOTE: This function is limited by PHP's memory limit, as the (f)passthru functions are really intelligent and try to load the complete file into memory instead streaming it to the client.
-
-[Category:MidCOM](Category:MidCOM "wikilink")
