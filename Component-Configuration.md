@@ -6,7 +6,7 @@ In classes derived from the [[Component Baseclasses]], the current configuration
 $show_archive = $this->_config->get('show_archive');
 ```
 
-The same information is available in the component's [Style Elements](Style_Elements):
+The same information is available in the component's [[Style Elements]]:
 
 ``` php
 $show_archive = $data['config']->get('show_archive');
