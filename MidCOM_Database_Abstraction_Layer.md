@@ -1,11 +1,11 @@
 [[MidCOM]]'s Database Abstraction Layer (DBA) provides an interface to [[MgdSchema]] functionality of the [[Midgard]] storage backend. They are part of the [MidCOM Base Classes](MidCOM_Base_Classes) an act like a wrapper and provide Midgard functionality to the MidCOM framework.
 
-Internally, this is imlemented with the ```[[midcom_core_dbaobject]]``` base class that acts as a decorator to Midgard objects. DBA classes have to extend this base class to get a PHP object representing the database table row.
+Internally, this is imlemented with the [[midcom_core_dbaobject]] base class that acts as a decorator to Midgard objects. DBA classes have to extend this base class to get a PHP object representing the database table row.
 
 Main Features
 -------------
 
-One important part of this layer is ```[[midcom_core_querybuilder]]```, which provides access to the storage backend. In all DBA-based classes, methods like `new_query_builder()` and functionality like the [MidCOM ACL](MidCOM_ACL) system is automatically available.
+One important part of this layer is [[midcom_core_querybuilder]], which provides access to the storage backend. In all DBA-based classes, methods like `new_query_builder()` and functionality like the [MidCOM ACL](MidCOM_ACL) system is automatically available.
 
 There are also a number of event handlers that are automatically triggered when a DBA object is updated, created or deleted. One of them is called before the operation, another one after it is completed. For deletion, they look like this:
 
