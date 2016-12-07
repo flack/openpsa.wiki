@@ -1,1 +1,1 @@
-This [Purecode Component](MidCOM_Purecode_Components) provides a [Topic](Topics) management interface
+This [Purecode Component](Purecode Components) provides a [Topic](Topics) management interface
