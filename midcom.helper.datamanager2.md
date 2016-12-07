@@ -1,10 +1,8 @@
-This [MidCOM Purecode Component](MidCOM_Purecode_Components) holds the second generation of the [MidCOM Datamanager](MidCOM_Datamanager) available since [MidCOM](MidCOM) 2.5.
-
-New features include AJAX support, which lead to features like [On-Site Editing](AJAX_On-Site_Editing) and the AJAX powered widgets detailed below. Datamanager 2 also supports forms with multiple pages and introduces the new [Datamanager2 Schemas](Datamanager2_Schemas) (which are incompatible with the ones from DM1).
+This [Purecode Component](MidCOM_Purecode_Components) holds the second generation of the [MidCOM Datamanager](MidCOM_Datamanager) available since [[MidCOM]] 2.5. It is configurable via [Datamanager2 Schemas](Datamanager2_Schemas).
 
 ### Widgets
 
-Widgets can be used in any forms or views by specifying the widget for one field in the DM2 Schema definition. Most of widgets only work with a few or just one data type. A widget is defined as a class in the package [midcom.helper.datamanager2](midcom.helper.datamanager2):
+Widgets can be used in any forms or views by specifying the widget for one field in the DM2 Schema definition. Most of widgets only work with a few or just one data type. A widget is defined as a class extending `midcom_helper_datamanager2_widget`:
 
 #### Standard HTML Widgets
 
