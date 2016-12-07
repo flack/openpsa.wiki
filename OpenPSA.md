@@ -15,7 +15,7 @@ OpenPSA (Open Professional Services Automation) is a management suite for softwa
 
 OpenPSA includes a system of creating relations between arbitrary objects ([[org.openpsa.relatedto]]), which among other things in provides [wiki](net.nemein.wiki) integration.
 
-The [[MidCOM]] framework provides an interface for extending OpenPSA's functionality, and to reuse pats of OpenPSA in custom applications.
+On the technical level, OpenPSA is implemented on top of the [[MidCOM]] framework as a set of [[Components]], which makes it easy to use them separately in custom applications, or to extend OpenPSA functionality.
 
 Installation
 ------------
