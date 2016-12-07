@@ -52,7 +52,7 @@ Datamanager2 supports a number of types, each of which is defined is a class ext
 - [parameters](midcom_helper_datamanager2_type_parameters)
 - [password](midcom_helper_datamanager2_type_password)
 - [photo](midcom_helper_datamanager2_type_photo)
-- [privilege](midcom_helper_datamanager2_type_privilege) - [MidCOM ACL](MidCOM_ACL) management
+- [privilege](midcom_helper_datamanager2_type_privilege) - [[ACL]] management
 - [privilegeset](midcom_helper_datamanager2_type_privilegeset)
 - [select](midcom_helper_datamanager2_type_select)
 - [table](midcom_helper_datamanager2_type_table) - disabled
