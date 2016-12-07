@@ -1,6 +1,6 @@
 [[MidCOM]]'s Database Abstraction Layer (DBA) provides an interface to [[MgdSchema]] functionality of the [[Midgard]] storage backend. They are part of the [MidCOM Base Classes](MidCOM_Base_Classes) an act like a wrapper and provide Midgard functionality to the MidCOM framework.
 
-Internally, this is imlemented with the [[midcom_core_dbaobject]] base class that acts as a decorator to Midgard objects. DBA classes have to extend this base class to get a PHP object representing the database table row.
+Internally, this is implemented with the [[midcom_core_dbaobject]] base class that acts as a decorator to Midgard objects. DBA classes have to extend this base class to get a PHP object representing the database table row.
 
 Main Features
 -------------
