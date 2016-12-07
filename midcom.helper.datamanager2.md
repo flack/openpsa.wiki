@@ -1,4 +1,4 @@
-This [Purecode Component](MidCOM_Purecode_Components) holds the second generation of the [MidCOM Datamanager](MidCOM_Datamanager) available since [[MidCOM]] 2.5. It is configurable via [Datamanager2 Schemas](Datamanager2_Schemas).
+This [Purecode Component](MidCOM_Purecode_Components) holds the second generation of the [MidCOM Datamanager](MidCOM_Datamanager) available since [[MidCOM]] 2.5. It is configurable via [Datamanager Schemas](Datamanager Schemas).
 
 ### Widgets
 
