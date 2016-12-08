@@ -6,46 +6,46 @@ MgdSchema XML structure
 MgdSchema XML definitions include information about fieldnames (which are available as object attributes) and the corresponding data types. Aside from that, they can mark fields as links (allowing querying by linked constraints) and they can also include hierarchic information, i.e. tree structures. Here's for example the (slightly shortened) MgdSchema for `midgard_article`:
 
 ```xml
-    <type name="midgard_article" table="article" parent="midgard_topic">
-        <property name="id" type="unsigned integer" primaryfield="id">
-            <description>Local non-replication-safe database identifier</description>
-        </property>
-        <property name="name"     type="string" index="yes">
-            <description>URL name of the article</description>
-        </property>
-        <property name="extra1"   type="string">
-            <description>Extra string field</description>
-        </property>
-        <property name="extra2"   type="string">
-            <description>Extra string field</description>
-        </property>
-        <property name="extra3"   type="string">
-            <description>Extra string field</description>
-        </property>
-        <property name="type"     type="integer" index="yes">
-            <description>Type of the article</description>
-        </property>
-        <property name="up"       type="unsigned integer" link="midgard_article:id" upfield="up">
-            <description>Possible prior part of the article</description>
-        </property>
-        <property name="topic"    type="unsigned integer" link="midgard_topic:id" parentfield="topic">
-            <description>Topic the article is under</description>
-        </property>
-        <property name="title"    type="string">
-            <description>Title of the article</description>
-        </property>
-        <property name="abstract" type="text">
-            <description>Short abstract of the article</description>
-        </property>
-        <property name="content"  type="text">
-            <description>Content of the article</description>
-        </property>
-        <property name="url"      type="string" index="yes">
-            <description>External URL of the article</description>
-        </property>
-        <property name="lang"     type="unsigned integer" link="midgard_language:id">
-            <description>Language the article is in</description>
-        </property>
+<type name="midgard_article" table="article" parent="midgard_topic">
+    <property name="id" type="unsigned integer" primaryfield="id">
+        <description>Local non-replication-safe database identifier</description>
+    </property>
+    <property name="name" type="string" index="yes">
+        <description>URL name of the article</description>
+    </property>
+    <property name="extra1" type="string">
+        <description>Extra string field</description>
+    </property>
+    <property name="extra2" type="string">
+        <description>Extra string field</description>
+    </property>
+    <property name="extra3" type="string">
+        <description>Extra string field</description>
+    </property>
+    <property name="type" type="integer" index="yes">
+        <description>Type of the article</description>
+    </property>
+    <property name="up" type="unsigned integer" link="midgard_article:id" upfield="up">
+        <description>Possible prior part of the article</description>
+    </property>
+    <property name="topic" type="unsigned integer" link="midgard_topic:id" parentfield="topic">
+        <description>Topic the article is under</description>
+    </property>
+    <property name="title" type="string">
+        <description>Title of the article</description>
+    </property>
+    <property name="abstract" type="text">
+        <description>Short abstract of the article</description>
+    </property>
+    <property name="content" type="text">
+        <description>Content of the article</description>
+    </property>
+    <property name="url" type="string" index="yes">
+        <description>External URL of the article</description>
+    </property>
+    <property name="lang" type="unsigned integer" link="midgard_language:id">
+        <description>Language the article is in</description>
+    </property>
     </type>
 ```
 
