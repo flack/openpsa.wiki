@@ -8,13 +8,13 @@ DB access happens a [database abstraction layer](MidCOM DBA) (DBA for short). [[
 
 The central entry point into the system is the `midcom_application` class, an instance of which is available via the static `midcom::get()` accessor:
 
-```
+```php
 $app = midcom::get();
 ```
 
 From this instance, most of the framework's services can be accessed:
 
-```
+```php
 // Make sure we have a logged-in user and display a login form if not
 $app->auth->require_valid_user();
 // Fetch a translation for a string and output
