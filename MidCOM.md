@@ -14,7 +14,7 @@ See also:
 
 [MidCOM Constants](MidCOM_Constants)
 
-[MidCOM PHP Superglobal](MidCOM_PHP_Superglobal)
+[midcom accessor]
 
 [MidCOM API](MidCOM_API)
 
