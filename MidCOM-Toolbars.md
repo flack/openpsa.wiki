@@ -1,4 +1,4 @@
-This [MidCOM Service](MidCOM_Services) provides on-site administration. [[Components]] can use hooks to include custom commands into the menus. An interface to [[midcom.services.toolbars]] is included into the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal).
+This [MidCOM Service](MidCOM_Services) provides on-site administration. [[Components]] can use hooks to include custom commands into the menus. An interface to [[midcom.services.toolbars]] is included into the [[midcom accessor]].
 
 To use the on-site administration interface, the follwoing code should be include into one of the [Root Style's](Root_Style) [Elements](Style_Elements):
 
