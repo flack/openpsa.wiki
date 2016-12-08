@@ -1,0 +1,1 @@
+The [component](Components) org.openpsa.calendar provides a calendar for OpenPSA. It supports viewing multiple group/person calendars at the same time and automatically searches for information possibly related to calendar entries.
