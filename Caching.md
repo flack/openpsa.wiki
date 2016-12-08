@@ -1,4 +1,4 @@
-[[MidCOM]] can cache a number of different types of objects in different ways. For example, data relevant to the [[ACL]] system can be cached with [memcached](memcached). Also, mechanisms exist to cache the actual content objects, but they depend on the [[Components]] to invalidate the cache at the right time.
+[[MidCOM]] can cache a number of different types of objects in different ways. For example, data relevant to the [[ACL]] system can be cached with [memcached](memcached). Also, mechanisms exist to cache completely rendered HTML content, but they depend on the [[Components]] to invalidate the cache at the right time.
 
 The [URL Method](MidCOM_URL_Methods) `midcom-cache-invalidate` can be used to force the regeneration of all caches.
 
