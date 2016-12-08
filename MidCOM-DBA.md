@@ -5,7 +5,7 @@ Another important part of this layer is [[midcom_core_querybuilder]], which prov
 Main Features
 -------------
 
-DBA classes must extend `midcom_core_dbaobject`, which provides methods like `new_query_builder()` and integrations with [[ACL]] and other [[MidCOM Services]]. 
+DBA classes must extend `midcom_core_dbaobject`, which provides methods like `new_query_builder()` and integrations with [[ACL]] and other [[Services]]. 
 
 There are also a number of event handlers that are automatically triggered when a DBA object is updated, created or deleted. One of them is called before the operation, another one after it is completed. For deletion, they look like this:
 
