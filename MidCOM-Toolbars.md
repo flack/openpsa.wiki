@@ -20,3 +20,11 @@ public function _handler_index($handler_id, array $args, array &$data)
     $this->_node_toolbar->add_item($my_topic_button);
 }
 ```
+
+Apart from this, `midcom_helper_toolbar` can also be used independently to create and render new toolbars:
+
+```php
+$toolbar = new midcom_helper_toolbar;
+$toolbar->add_item($button);
+echo $toolbar->render();
+```
