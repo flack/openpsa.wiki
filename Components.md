@@ -1,12 +1,12 @@
-[MidCOM](MidCOM) Components are reusable modules which provide a set of
+[[MidCOM]] Components are reusable modules which provide a set of
 defined functionalities. There are components for many common web tasks,
 like [blogs](net.nehmer.blog), [wikis](net.nemein.wiki),
 [slideshows](org.openpsa.slideshow) and also complex applications like
 [OpenPSA](OpenPSA).
 
 Besides the regular components, which are bound to a [Topic](Topics),
-there is also a number of so-called [Purecode
-Components](MidCOM_Purecode_Components), which provide functionality
+there is also a number of so-called [[Purecode
+Components]], which provide functionality
 that can be included in other code (like the [commenting
 system](net.nehmer.comments)), or that is accessible via the browser
 (like the on-site administration tools).
@@ -105,7 +105,7 @@ Elements](Style_Elements), included [Snippets](Snippets) and PHP-enabled
 You can also load both Purecode and regular Components from within other
 Components with
 [midcom_helper_componentloader](midcom_helper_componentloader),
-available in the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal):
+available in the [[midcom accessor]]:
 
 ```php
 //regular components:
