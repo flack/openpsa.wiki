@@ -45,7 +45,7 @@ See also:
 
 - [MidCOM Constants](MidCOM_Constants)
 - [MidCOM API](MidCOM_API)
-- [midcom.services.cron]
+- [[midcom.services.cron]]
 
 Configuration
 -------------
