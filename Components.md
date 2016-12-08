@@ -108,5 +108,5 @@ written by an organization with the web address linkm.de.
 
 The Component's name also serves as a prefix to the Component's classes,
 for example [net.nehmer.branchenbuch](net.nehmer.branchenbuch) classes
-are called net_nehmer_branchenbuch_entry, net_nehmer_branchenbuch_admin
+are called `net_nehmer_branchenbuch_entry`, `net_nehmer_branchenbuch_navigation`
 and so on.
