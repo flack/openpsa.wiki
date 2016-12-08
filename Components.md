@@ -12,20 +12,18 @@ that can be included in other code (like the [commenting system](net.nehmer.comm
 
 These are the folders/files you will typically encounter in components:
 
-- `config/` contains the [Component
-Manifest](Component Manifests), a [config file](Component Configuration), the [[Routing]] information, and optionally the default [[Datamanager Schemas]],
-- `cron/` holds the component's cron jobs, if any
-- `documentation/` contains the component's documentation
-- `exec/` for scripts called with the [MidCOM URL Method](MidCOM URL Methods) `midcom-exec-`
-- `handler/` contains the request handler classes
-- `locale/` contains files with the defined localization strings
-- `midcom/` contains the component interface class
-- `static/` contains static files which are copied to `midcom-static`
-during installation
-- `style/` contains the Component's default [Style
-Elements](Style_Elements)
-- `navigation.php` - integration into [[MidCOM NAP]]
-- `viewer.php` - baseclass for request handling
+| path | description |
+| --- | --- |
+| `config/` | contains the [Component Manifest](Component Manifests), a [config file](Component Configuration), the [[Routing]] information, and optionally the default [[Datamanager Schemas]] |
+| `cron/` | holds the component's cron jobs, if any |
+| `documentation/` | contains the component's documentation |
+| `exec/` | for scripts called with the [MidCOM URL Method](MidCOM URL Methods) `midcom-exec-` |
+| `handler/` | contains the request handler classes |
+| `locale/` | contains files with the defined localization strings |
+| `midcom/` | contains the component interface class |
+| `style/` | contains the Component's default [Style Elements](Style_Elements) |
+| `navigation.php` | integration into [[MidCOM NAP]] |
+| `viewer.php`| baseclass for request handling |
 
 Apart from `config/` and `midcom/`, all entries are optional (depending on component type and required functionality)
 
