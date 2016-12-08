@@ -1,8 +1,14 @@
-[[MidCOM]] can cache a number of different types of objects in different ways. For example, data relevant to the [[ACL]] system can be cached with [memcached](memcached). Also, mechanisms exist to cache completely rendered HTML content, but they depend on the [[Components]] to invalidate the cache at the right time.
+[[MidCOM]]'s cache service consists of two principal modules, both of which can be accessed through the static accessor:
 
-The [URL Method](MidCOM_URL_Methods) `midcom-cache-invalidate` can be used to force the regeneration of all caches.
+```php
+$cache = midcom::get()->cache;
+// Content cache:
+$cache->content->invalidate($guid);
+// Memcache:
+$cache->memcache->invalidate($guid);
+```
 
-[[MidCOM]] can cache a number of different types of objects in different ways. For example, data relevant to the [[ACL]] system can be cached with [memcached](memcached). Also, mechanisms exist to cache completely rendered HTML content, but they depend on the [[Components]] to invalidate the cache at the right time.
+`memcache` (which may or may not use Memcached as its backend) is a generic key => value store, which is used by a number of services, can be used in [[Components]] as well. The `content` cache module acts more like a proxy, in that it captures and caches the rendered HTML for a page, so that it can serve it from cache instead of having the application render it over and over again.
 
 The [URL Method](MidCOM_URL_Methods) `midcom-cache-invalidate` can be used to force the regeneration of all caches.
 
