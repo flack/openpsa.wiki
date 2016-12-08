@@ -7,10 +7,10 @@ midcom::get()->componentloader->load('org.openpsa.documents');
 Structure
 ---------
 
--   `midcom::get()` - This is a [midcom_application](midcom_application) objects, with all the respective attributes and methods (see [[midcom_application]] for a complete listing).
-    -    `midcom::get()->auth` - Access point to [midcom.services.auth](midcom.services.auth).
+-   `midcom::get()` - This is a [[midcom_application]] object, with all the respective attributes and methods
+    -    `midcom::get()->auth` - Access point to [[midcom.services.auth]]
         -   `midcom::get()->auth->admin` - true when the currently logged in User has admin privileges
-        -   `midcom::get()->auth->user` - A [midcom_core_user](midcom_core_user) object of the currently logged in User
+        -   `midcom::get()->auth->user` - A [[midcom_core_user]] object of the currently logged in User
         -   `midcom::get()->auth->sessionmgr`
     -   `midcom::get()->cache` - [[Caching]] service
     -   `midcom::get()->componentloader` - [[midcom_helper__componentloader]] object. Can be used to load [[Components]]
