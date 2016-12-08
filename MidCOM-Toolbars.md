@@ -14,9 +14,9 @@ The centralized toolbar is divided into three submenus, Page, Folder and Website
 [[Components]] can include custom commands into the menus. In handlers, both the view and the topic toolbar are available through inherited properties:
 
 ```php
-    public function _handler_index($handler_id, array $args, array &$data)
-    {
-        $this->_view_toolbar->add_item($my_button);
-        $this->_node_toolbar->add_item($my_topic_button);
-    }
+public function _handler_index($handler_id, array $args, array &$data)
+{
+    $this->_view_toolbar->add_item($my_button);
+    $this->_node_toolbar->add_item($my_topic_button);
+}
 ```
