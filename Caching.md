@@ -6,7 +6,7 @@ The [URL Method](MidCOM_URL_Methods) `midcom-cache-invalidate` can be used to fo
 
 The [URL Method](MidCOM_URL_Methods) `midcom-cache-invalidate` can be used to force the regeneration of all caches.
 
-### Cache configuration
+## Configuration
 
 
 #### `array` `cache_autoload_queue`
