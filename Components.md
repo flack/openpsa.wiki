@@ -2,7 +2,7 @@
 defined functionalities. There are components for many common web tasks,
 like [blogs](net.nehmer.blog), [wikis](net.nemein.wiki),
 [slideshows](org.openpsa.slideshow) and also complex applications like
-[OpenPSA](OpenPSA).
+[[OpenPSA]], which combine multiple components.
 
 Besides the regular components, which are bound to a [Topic](Topics),
 there is also a number of so-called [[Purecode Components]], which provide functionality
