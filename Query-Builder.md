@@ -1,6 +1,6 @@
 Query Builder is a feature in the [[Midgard]] which is used to run database queries. It only works with data structures based on [[MgdSchema]].
 
-In [[MidCOM]], Query Builder functionality is available to [DBA classes](MidCOM DBA) in the `new_query_builder()` method, while the class [[midcom_helper__dbfactory]] (accessible via the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal)) allows for generic access.
+In [[MidCOM]], Query Builder functionality is available to [DBA classes](MidCOM DBA) in the `new_query_builder()` method, while the class [[midcom_helper__dbfactory]] (accessible via the [[midcom accessor]]) allows for generic access.
 
 Query Builder always returns MgdSchema objects. If only specific bits of information are needed, [[Midgard Collector]] can be used instead.
 
