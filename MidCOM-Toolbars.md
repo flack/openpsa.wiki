@@ -1,4 +1,4 @@
-This service provides on-site administration. To use it, the following code should be included into one of the theme's [[Style Elements]]:
+This service provides an interface for working with toolbars. To render them, the following code should be included into one of the theme's [[Style Elements]]:
 
 ```php
 midcom::get()->toolbars->show();
