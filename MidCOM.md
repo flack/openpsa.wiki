@@ -1,20 +1,49 @@
 [[MidCOM]] (short for "[[Midgard]] Component Framework") is a framework
-for developing web applications and content management systems. It
-provides a number of [services](MidCOM_Services), a [database
-abstraction layer](MidCOM DBA) (DBA for short)
-around Midgard objects and an interface for writing modules in the form
-of [[Components]].
+for developing web applications and content management systems. It includes implementations for many services a typical application needs, and an interface for extending it with custom [[Components]]. 
 
-MidCOM offers a [[Style Engine]] for customizing
-output. [[Routing]] is component and
-[topic](Topics)-based and can be extended with [[MidCOM URL Methods]] to embed commands into request URLs. Many
-more [MidCOM Features](MidCOM_Features) are described in a separate article.
+DB access happens a [database abstraction layer](MidCOM DBA) (DBA for short). [[Routing]] is component and
+[topic](Topics)-based and can be extended with [[MidCOM URL Methods]] to embed commands into request URLs
+
+## Services
+
+The central entry point into the system is the `midcom_application` class, an instance of which is available via the static `midcom::get()` accessor:
+
+```
+$app = midcom::get();
+```
+
+From this instance, most of the framework's services can be accessed:
+
+```
+// Make sure we have a logged-in user and display a login form if not
+$app->auth->require_valid_user();
+// Fetch a translation for a string and output
+echo $app->i18n->get_string('login');
+```
+
+These services are available currently:
+
+- `midcom::get()->auth` - Access point to [[midcom.services.auth]]
+- `midcom::get()->cache` - [[Caching]] service
+- `midcom::get()->componentloader` - [[midcom_helper__componentloader]] object. Can be used to load [[Components]]
+- `midcom::get()->dbclassloader` - Access point to [[midcom_services_dbclassloader]]
+- `midcom::get()->dbfactory` - Access point to [[midcom_helper__dbfactory]]
+- `midcom::get()->i18n` - [[midcom_services_i18n]] object
+- `midcom::get()->indexer` - [[midcom_services_indexer]] object
+- `midcom::get()->metadata` - [[midcom_services_metadata]] object
+- `midcom::get()->permalinks` - [[midcom_services_permalinks]] interface
+- `midcom::get()->metadata` - [[midcom_services_metadata]] object
+- `midcom::get()->rcs` - [[midcom_services_rcs]] object
+- `midcom::get()->serviceloader` - [[midcom_helper_serviceloader]] object
+- `midcom::get()->session` - [[midcom_service__sessioning]] object
+- `midcom::get()->style` - Access point to the [[Style Engine]]
+- `midcom::get()->toolbars` - Access point to the [MidCOM Toolbars](MidCOM_Toolbars) service
+- `midcom::get()->tmp` - [[midcom_services_tmp]] object
+- `midcom::get()->uimessages` - [[midcom_services_uimessages]] object
 
 See also:
 
 [MidCOM Constants](MidCOM_Constants)
-
-[[midcom accessor]]
 
 [MidCOM API](MidCOM_API)
 
