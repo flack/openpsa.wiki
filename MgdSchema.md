@@ -46,7 +46,7 @@ MgdSchema XML definitions include information about fieldnames (which are availa
     <property name="lang" type="unsigned integer" link="midgard_language:id">
         <description>Language the article is in</description>
     </property>
-    </type>
+</type>
 ```
 
 
