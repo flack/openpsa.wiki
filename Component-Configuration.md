@@ -4,6 +4,8 @@ Default configuration for [[Components]] is stored in the file `config.inc` in t
 'show_archive' => false,
 ```
 
+### Reading Config Values
+
 In classes derived from the [[Component Baseclasses]], the current configuration is available in the attribute `_config`:
 
 ``` php
