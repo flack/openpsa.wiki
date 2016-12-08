@@ -6,7 +6,7 @@ around Midgard objects and an interface for writing modules in the form
 of [[Components]].
 
 MidCOM offers a [[Style Engine]] for customizing
-output. Routing is component and
+output. [[Routing]] is component and
 [topic](Topics)-based and can be extended with [[MidCOM URL Methods]] to embed commands into request URLs. Many
 more [MidCOM Features](MidCOM_Features) are described in a separate article.
 
