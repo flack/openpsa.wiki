@@ -1,4 +1,4 @@
-Datamanager Schemas are used to configure [Datamanager 2](midcom.helper.datamanager2)-powered forms. In spite of the similar-sounding name, they are not related to the [MgdSchema](MgdSchema) XML files, which are used to describe the database table layout.
+Datamanager Schemas are used to configure [[Datamanager]]-powered forms. In spite of the similar-sounding name, they are not related to the [MgdSchema](MgdSchema) XML files, which are used to describe the database table layout.
 
 Almost all forms in [[Components]] are based on Schemas, and their data structure as well as validation and other rules can be altered by user-defined Schemas. The default schema is usually located in `config/schemadb_default.inc`.
 
