@@ -26,8 +26,8 @@ NAP constants
 -   MIDCOM_NAV_ABSOLUTEURL - The absolute URL of the current Topic, excluding the domain name, [Host](Hosts) prefix and [Page](Pages)
 -   MIDCOM_NAV_FULLURL - The full URL, including the domain name
 -   MIDCOM_NAV_PERMALINK
--   MIDCOM_NAV_RELATIVEURL - The URL name of the element in question (relative to the Root [Topic](Topics) of the current [Page](Pages) or [Host](Hosts))
--   MIDCOM_NAV_URL - The URL name of the element in question (relative to the [Topic](Topics) of the current [MidCOM Component](MidCOM Components)).
+-   MIDCOM_NAV_RELATIVEURL - The URL name of the element in question (relative to the Root [topic](Topics) of the current [Page](Pages) or [Host](Hosts))
+-   MIDCOM_NAV_URL - The URL name of the element in question (relative to the [topic](Topics) of the current [component](Components)).
 
 #### MidCOM NAP Sorting Modes
 
