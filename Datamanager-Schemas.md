@@ -4,26 +4,6 @@ Almost all forms in [[Components]] are based on Datamanager Schemas, and their d
 
 Aside from specifying the data type, field name and storage location, Schemas are the place where widgets are assigned to content, and input validation can be triggered.
 
-Creating custom Schemas
------------------------
-
-Schemas are regular PHP arrays and can be defined in the [Snippetdir](Snippetdirs) [sitegroup-config](sitegroup-config):
-
-1.  Create a [Snippetdir](Snippetdirs) named like the Component in question (e.g. [net.nehmer.blog](net.nehmer.blog))
-2.  Create a [Snippet](Snippets) named `config` with at least the following lines:
-
-```php
- "schemadb"       => "/sitegroup-config/componentname/schema",
- "schemadbs"      => Array (
-  "/sitegroup-config/componentname/schema" => "Our schemadb",
- ),
- "default_schema" => "default",
-```
-
-1.  The actual Schemas are then defined in the [Snippet](Snippets) `schema`
-
-For a specific [Topic](Topics), Schemas can be defined as well. This is usually set in a [MidCOM Toolbar](MidCOM_Toolbars)
-
 Schema fields have the following main properties:
 
 ### Storage
@@ -35,6 +15,17 @@ This is used to tell the system where to store the contents of the field. These 
 - attachment - store the content to a file [Attachment](Attachments) of the object
 
 Furthermore, it is possible to specify `null` as the storage location, which means that no automatic storage will happen or `tmp`, which will save contents in a temporary object.
+
+Creating custom Schemas
+-----------------------
+
+To create your own Datamanager Schema, just override the include path in the [[Component configuration]]:
+
+```
+ "schemadb"       => "path-to-my-schema",
+```
+
+`path-to-my-schema` should then include the schmea you want to use
 
 Links
 --------
