@@ -14,7 +14,7 @@ They are used to index the Property arrays returned by the NAP classes and withi
 
 ### Component Context Keys
 
-They can be accessed form the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal) with the help of [get_context_data](get_context_data), where a listing can be found.
+They can be accessed from the [[midcom accessor]] with the help of [get_context_data](get_context_data), where a listing can be found.
 
 ### MidCOM Debugging System
 
