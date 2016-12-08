@@ -87,6 +87,14 @@ This is used to tell the system where to store the contents of the field. These 
 
 Furthermore, it is possible to specify `null` as the storage location, which means that no automatic storage will happen or `tmp`, which will save contents in a temporary object.
 
+### Type
+
+This defines the data type that is expected in this field
+
+### widget
+
+This defines the UI element that should be rendered to interact with the value
+
 Creating custom Schemas
 -----------------------
 
