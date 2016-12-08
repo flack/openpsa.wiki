@@ -1,4 +1,4 @@
-[MidCOM](MidCOM) supports Access Control Lists where privileges can be assigned to users or content objects. The [Service](Services) [[midcom.services.auth]] holds the necessary functionality.
+[MidCOM](MidCOM) supports Access Control Lists where privileges can be assigned to users or content objects. The service [[midcom.services.auth]] holds the necessary functionality.
 
 Privileges can be assigned to [[Groups]], [[Persons]] and magic assignees, like 'EVERYONE', 'ANONYMOUS' or 'USERS'. The [[MidCOM DBA]] method `get_class_magic_default_privileges` can be used to set default privileges for all objects of a DBA type.
 
