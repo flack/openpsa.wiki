@@ -23,23 +23,23 @@ echo $app->i18n->get_string('login');
 
 These services are available currently:
 
-- `midcom::get()->auth` - Access point to [[midcom.services.auth]]
-- `midcom::get()->cache` - [[Caching]] service
-- `midcom::get()->componentloader` - [[midcom_helper__componentloader]] object. Can be used to load [[Components]]
-- `midcom::get()->dbclassloader` - Access point to [[midcom_services_dbclassloader]]
-- `midcom::get()->dbfactory` - Access point to [[midcom_helper__dbfactory]]
-- `midcom::get()->i18n` - [[midcom_services_i18n]] object
-- `midcom::get()->indexer` - [[midcom_services_indexer]] object
-- `midcom::get()->metadata` - [[midcom_services_metadata]] object
-- `midcom::get()->permalinks` - [[midcom_services_permalinks]] interface
-- `midcom::get()->metadata` - [[midcom_services_metadata]] object
-- `midcom::get()->rcs` - [[midcom_services_rcs]] object
-- `midcom::get()->serviceloader` - [[midcom_helper_serviceloader]] object
-- `midcom::get()->session` - [[midcom_service__sessioning]] object
-- `midcom::get()->style` - Access point to the [[Style Engine]]
-- `midcom::get()->toolbars` - Access point to the [MidCOM Toolbars](MidCOM_Toolbars) service
-- `midcom::get()->tmp` - [[midcom_services_tmp]] object
-- `midcom::get()->uimessages` - [[midcom_services_uimessages]] object
+- `auth` - Access point to [[midcom.services.auth]]
+- `cache` - [[Caching]] service
+- `componentloader` - [[midcom_helper__componentloader]] object. Can be used to load [[Components]]
+- `dbclassloader` - Access point to [[midcom_services_dbclassloader]]
+- `dbfactory` - Access point to [[midcom_helper__dbfactory]]
+- `i18n` - [[midcom_services_i18n]] object
+- `indexer` - [[midcom_services_indexer]] object
+- `metadata` - [[midcom_services_metadata]] object
+- `permalinks` - [[midcom_services_permalinks]] interface
+- `metadata` - [[midcom_services_metadata]] object
+- `rcs` - [[midcom_services_rcs]] object
+- `serviceloader` - [[midcom_helper_serviceloader]] object
+- `session` - [[midcom_service__sessioning]] object
+- `style` - Access point to the [[Style Engine]]
+- `toolbars` - Access point to the [MidCOM Toolbars](MidCOM_Toolbars) service
+- `tmp` - [[midcom_services_tmp]] object
+- `uimessages` - [[midcom_services_uimessages]] object
 
 See also:
 
