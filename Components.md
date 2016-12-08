@@ -32,11 +32,11 @@ Apart from `config/` and `midcom/`, all entries are optional (depending on compo
 Each Component has a unique name, which is constructed similar to names
 a Java packages and consists of the web address of the organization or
 person who wrote the Component and an identifier. For example:
-[de.linkm.newsticker](de.linkm.newsticker) is the newsticker Component
-written by an organization with the web address linkm.de.
+`de.linkm.newsticker` is the newsticker Component
+written by an organization with the web address `linkm.de`.
 
 The Component's name also serves as a prefix to the Component's classes,
-for example [net.nehmer.branchenbuch](net.nehmer.branchenbuch) classes
+for example `net.nehmer.branchenbuch` classes
 are called `net_nehmer_branchenbuch_entry`, `net_nehmer_branchenbuch_navigation`
 and so on.
 
