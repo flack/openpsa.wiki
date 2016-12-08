@@ -6,7 +6,7 @@ By default, the following privileges are available:
 
 ### Midgard Core Privileges
 
-These privileges are part of the [MidCOM DBA] and are available to all [MgdSchema](MgdSchema) based objects.
+These privileges are part of the [[MidCOM DBA]] and are available to all [MgdSchema](MgdSchema) based objects.
 
 -   **midgard:read** controls read access to the object, if denied, you cannot load the object from the database. This privilege is granted by default.
 -   **midgard:update** controls updating of objects. Be aware that you need to be able to read the object before updating it, it is granted by default only for owners.
