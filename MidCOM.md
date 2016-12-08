@@ -21,17 +21,17 @@ $app->auth->require_valid_user();
 echo $app->i18n->get_string('login');
 ```
 
-These services are available currently:
+These services are available through `midcom_application` currently:
 
 - `auth` - Access point to [[midcom.services.auth]]
 - `cache` - [[Caching]] service
 - `componentloader` - [[midcom_helper__componentloader]] object. Can be used to load [[Components]]
 - `dbclassloader` - Access point to [[midcom_services_dbclassloader]]
 - `dbfactory` - Access point to [[midcom_helper__dbfactory]]
-- `i18n` - [[midcom_services_i18n]] object
+- `i18n` - [[Internationalization]] subsystem
 - `indexer` - [[midcom_services_indexer]] object
 - `metadata` - [[midcom_services_metadata]] object
-- `permalinks` - [[midcom_services_permalinks]] interface
+- `permalinks` - [[Permalinks]] service
 - `metadata` - [[midcom_services_metadata]] object
 - `rcs` - [[midcom_services_rcs]] object
 - `serviceloader` - [[midcom_helper_serviceloader]] object
