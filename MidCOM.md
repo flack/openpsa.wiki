@@ -44,7 +44,6 @@ These services are available through `midcom_application` currently:
 See also:
 
 - [MidCOM Constants](MidCOM_Constants)
-- [MidCOM API](MidCOM_API)
 - [[midcom.services.cron]]
 
 Configuration
