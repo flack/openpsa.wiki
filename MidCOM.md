@@ -14,7 +14,7 @@ See also:
 
 [MidCOM Constants](MidCOM_Constants)
 
-[midcom accessor]
+[[midcom accessor]]
 
 [MidCOM API](MidCOM_API)
 
