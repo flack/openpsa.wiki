@@ -62,24 +62,6 @@ MidCOM can also load [[Style Elements]] with the function
 [midcom_show_style](midcom_show_style) from the Style or
 [Substyle](Substyles) associated with the Topic.
 
-Configuration
--------------
-
-Components come with a default configuration, which can be overwritten
-in the [Snippetdir](Snippetdirs) [[sitegroup-config]]
-where the contents of the Component's `config` directory can be
-overwritten by creating a new [Snippet](Snippets) named like the
-Component's config file and editing it.
-
-Configuration options can also be altered for individual Topics by
-creating [[Parameters]] where `domain` holds the name of the MidCOM
-Component, `name` the name of the config option and `value` the new
-value. Usually, the Parameter creation happens automatically when using
-the configuration handlers provided in the [MidCOM Toolbars](MidCOM_Toolbars), so site admins don't have to worry about the
-specific database operations.
-
-The data structures of most Components can be altered with [[Datamanager Schemas]]. A custom Schema can be defined for the entire site or for one [Topic](Topics)
-
 Development
 -----------
 
