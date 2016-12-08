@@ -8,7 +8,7 @@ Besides the regular components, which are bound to a [Topic](Topics),
 there is also a number of so-called [[Purecode Components]], which provide functionality
 that can be included in other code (like the [commenting system](net.nehmer.comments)), or that is accessible via the browser (like the on-site administration tools).
 
-### Structure of a MidCOM Component
+## Structure
 
 These are the folders/files you will typically encounter in components:
 
