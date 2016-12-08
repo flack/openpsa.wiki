@@ -4,7 +4,7 @@ Default configuration for [[Components]] is stored in the file `config.inc` in t
 $show_archive = $this->_config->get('show_archive');
 ```
 
-The same information is available in the component's [[Style Elements]]:
+The same information is available in the component's [[Style Elements]] through `$data['config']`:
 
 ``` php
 $show_archive = $data['config']->get('show_archive');
