@@ -32,3 +32,5 @@ echo 'Article "' . $article->title . '" was last updated on ' . $revised . ' by 
 - `deleted`: Is the object deleted
 - `islocked`: Is the object locked
 - `isapproved`: Is the object approved
+
+Most of these fields are read-only, they are set automatically by the system
