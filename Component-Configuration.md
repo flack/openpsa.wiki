@@ -1,4 +1,10 @@
-Default configuration for [[Components]] is stored in the file `config.inc` in the component's `config` folder. In classes derived from the [[Component Baseclasses]], the current configuration is available in the attribute `_config`:
+Default configuration for [[Components]] is stored in the file `config.inc` in the component's `config` folder in the following format:
+
+```
+'show_archive' => false,
+```
+
+In classes derived from the [[Component Baseclasses]], the current configuration is available in the attribute `_config`:
 
 ``` php
 $show_archive = $this->_config->get('show_archive');
