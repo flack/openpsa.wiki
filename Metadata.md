@@ -23,7 +23,7 @@ echo 'Article "' . $article->title . '" was last updated on ' . $revised . ' by 
 - `schedulestart`: Scheduled start time
 - `scheduleend`: Scheduled start time
 - `hidden`: Is the object visible or not
-- `navnoentry`: Should the object be shown in navigation
+- `navnoentry`: Should the object be shown in [[Navigation]]
 - `size`: Object size in Bytes
 - `published`: Publication time
 - `score`: Order for sorting
