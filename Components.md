@@ -42,7 +42,7 @@ Customizing
 -----------
 
 You can modify the default Style Elements and use [[Component Configuration]]
-settings to influence the Component's behaviour. The builtin l10n strings can also be overridden
+settings to influence the Component's behaviour. The builtin [l10n strings](Internationalization) can also be overridden
 
 ### Working with Style Elements
 
