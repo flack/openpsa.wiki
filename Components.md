@@ -13,7 +13,7 @@ that can be included in other code (like the [commenting system](net.nehmer.comm
 These are the folders/files you will typically encounter in components:
 
 - `config/` contains the [Component
-Manifest](Component Manifests), a [config file](Component Configuration), and optionally the default [[Datamanager Schemas]],
+Manifest](Component Manifests), a [config file](Component Configuration), the [[Routing]] information, and optionally the default [[Datamanager Schemas]],
 - `cron/` holds the component's cron jobs, if any
 - `documentation/` contains the component's documentation
 - `exec/` for scripts called with the [MidCOM URL Method](MidCOM URL Methods) `midcom-exec-`
