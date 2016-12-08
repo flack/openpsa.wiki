@@ -1,4 +1,4 @@
-A [[MidCOM]] method that can be used to access [MidCOM Constants](MidCOM_Constants) in the [MidCOM PHP Superglobal](Midgard_PHP_Superglobals) and constants of the [MidCOM Navigation Access Point System](MidCOM_Navigation_Access_Point_System) in the following form:
+A [[MidCOM]] method that can be used to access [MidCOM Constants](MidCOM_Constants) in the [[midcom accessor]] and constants of the [MidCOM Navigation Access Point System](MidCOM_Navigation_Access_Point_System) in the following form:
 
 ```php
 midcom_core_context::get()->get_key(CONSTANT_NAME);
