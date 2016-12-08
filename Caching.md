@@ -8,7 +8,9 @@ $cache->content->invalidate($guid);
 $cache->memcache->invalidate($guid);
 ```
 
-`memcache` (which may or may not use Memcached as its backend) is a generic key => value store, which is used by a number of services, can be used in [[Components]] as well. The `content` cache module acts more like a proxy, in that it captures and caches the rendered HTML for a page, so that it can serve it from cache instead of having the application render it over and over again.
+`memcache` (which may or may not use Memcached as its backend) is a generic key => value store, which is used by a number of services, can be used in [[Components]] as well. 
+
+The `content` cache module acts more like a proxy, in that it captures and caches the rendered HTML for a page, so that it can serve it from cache instead of having the application render it over and over again.
 
 The [URL Method](MidCOM_URL_Methods) `midcom-cache-invalidate` can be used to force the regeneration of all caches.
 
