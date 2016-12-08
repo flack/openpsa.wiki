@@ -23,9 +23,9 @@ OpenPSA 9 can be installed via Composer, see [OpenPSA installation](OpenPSA_inst
 Version History
 ---------------
 
-The original [OpenPSA 1](OpenPSA_1) application was the successor to [Nemein.net](Nemein.net) and was written as a Midgard 1.0 application.
+The original OpenPSA 1 application was the successor to Nemein.net and was written as a Midgard 1.0 application.
 
-Versions starting from [OpenPSA 2](OpenPSA_2) until OpenPSA 8.09 were based on [MidCOM](MidCOM) and [MgdSchema](MgdSchema) and realise their functionality in [MidCOM Components](MidCOM_Components). The current series is [OpenPSA 9](OpenPSA_9).
+Versions starting from OpenPSA 2 until 8.09 were released by The Midgard Project. The current series is OpenPSA 9.
 
 Links
 --------
