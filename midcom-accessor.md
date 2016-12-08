@@ -1,18 +1,8 @@
 Most of [[MidCOM]]'s [[Services]] are available through the global `midcom::get()` accessor:
 
 ``` php
-//new syntax:
 midcom::get()->componentloader->load('org.openpsa.documents');
 ```
-
-Under the Midgard1 extension (and under Midgard 2 in backwards-compatibility mode) you can alternatively use the `$_MIDCOM` superglobal provided by the extension:
-
-``` php
-//old syntax:
-$_MIDCOM->componentloader->load('org.openpsa.documents');
-```
-
-See [$_MIDCOM Superglobal Migration Table]($_MIDCOM_Superglobal_Migration_Table) for a full mapping.
 
 Structure
 ---------
@@ -39,3 +29,14 @@ Structure
     -   `midcom::get()->toolbars` - Access point to the [MidCOM Toolbars](MidCOM_Toolbars) service
     -   `midcom::get()->tmp` - [[midcom_services_tmp]] object
     -   `midcom::get()->uimessages` - [[midcom_services_uimessages]] object
+
+### Backwards Compatibility
+
+Under the Midgard1 extension (and under Midgard 2 in backwards-compatibility mode) you can alternatively use the `$_MIDCOM` superglobal provided by the extension:
+
+``` php
+//old syntax:
+$_MIDCOM->componentloader->load('org.openpsa.documents');
+```
+
+See [$_MIDCOM Superglobal Migration Table]($_MIDCOM_Superglobal_Migration_Table) for a full mapping.
