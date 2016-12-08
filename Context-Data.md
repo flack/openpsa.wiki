@@ -1,4 +1,4 @@
-A [[MidCOM]] method that can be used to access [MidCOM Constants](MidCOM_Constants) in the [[midcom accessor]] and constants of the [MidCOM Navigation Access Point System](MidCOM_Navigation_Access_Point_System) in the following form:
+Context data consists of [component](Components)-specific data accessible through [[MidCOM]] in the following form:
 
 ```php
 midcom_core_context::get()->get_key(CONSTANT_NAME);
@@ -15,7 +15,6 @@ Component Context Keys
 
 -   MIDCOM_CONTEXT_ANCHORPREFIX: URL Anchor prefix relevant for dynamically loaded components, it includes a trailing slash and will give you the absolute URL to the requested URI of the system. (NOTE: This is not the URI to the component's topic, but the URI you would normally build relative URLs if your component was the primary one.)
 -   MIDCOM_CONTEXT_SUBSTYLE: Currently selected substyle, usually extracted from a URL prefix.
--   MIDCOM_CONTEXT_REQUESTTYPE: The type of the current request.
 -   MIDCOM_CONTEXT_ROOTTOPIC: The root topic object used to process this request.
 -   MIDCOM_CONTEXT_CONTENTTOPIC: The [Topic](Topics) object displayed in this request.
 -   MIDCOM_CONTEXT_COMPONENT: The name of the [component](Components) handling this request.
