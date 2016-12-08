@@ -41,11 +41,8 @@ tools for site management.
 Customizing
 -----------
 
-With [[Datamanager]] and [[Datamanager Schemas]], content structure and output can be
-customized. Furthermore, you can modify the default Style Elements and
-use [[Component Configuration]]
-settings to influence the Component's behaviour.
-
+You can modify the default Style Elements and use [[Component Configuration]]
+settings to influence the Component's behaviour. The builtin l10n strings can also be overridden
 
 ### Working with Style Elements
 
