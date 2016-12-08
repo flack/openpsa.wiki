@@ -15,7 +15,7 @@ Structure
     -   `midcom::get()->cache` - [[Caching]] service
     -   `midcom::get()->componentloader` - [[midcom_helper__componentloader]] object. Can be used to load [[Components]]
         -   `midcom::get()->componentloader->manifests` - An array of available component manifests
-    -   `midcom::get()->componentloader->dbclassloader` - Access point to the [MidCOM Service](MidCOM_Services) [[midcom_services_dbclassloader]]
+    -   `midcom::get()->dbclassloader` - Access point to the [MidCOM Service](MidCOM_Services) [[midcom_services_dbclassloader]]
     -   `midcom::get()->dbfactory` - Access point to [[midcom_helper__dbfactory]]
     -   `midcom::get()->i18n` - [[midcom_services_i18n]] object
     -   `midcom::get()->indexer` - [[midcom_services_indexer]] object
