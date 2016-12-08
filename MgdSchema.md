@@ -49,6 +49,14 @@ MgdSchema XML definitions include information about fieldnames (which are availa
 </type>
 ```
 
+Once this MgdSchema is read by the system, it will provide the `midgard_article` PHP class, which you can use to interact with the data:
+
+```php
+$article = new midgard_article($id);
+echo '<h1>' . $article->title . '</h1>';
+$article->abstract = 'My first article';
+$article->update();
+```
 
 Usage
 -----
