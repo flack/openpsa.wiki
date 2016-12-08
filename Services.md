@@ -5,7 +5,7 @@
 - [midcom.services.cache](midcom.services.cache): [[Caching]]
 - [midcom.services.cron](midcom.services.cron): service for cron jobs
 - [midcom.services.dbclassloader](midcom.services.dbclassloader)
-- [midcom.services.indexer](midcom.services.indexer): Used to generate an index for the search function, powered by [Apache Lucene](Apache_Lucene)
+- [midcom.services.indexer](midcom.services.indexer): Used to generate an index for the search function, powered by [[solr]]
 - [midcom.services.i18n](midcom.services.i18n): internationalization subsystem
 - [midcom.services.metadata](midcom.services.metadata): Metadata system
 - [midcom.services.permalinks](midcom.services.permalinks): Permalinks service
