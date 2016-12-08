@@ -1,4 +1,4 @@
-[[MidCOM]] includes a number of services that can be used by [MidCOM Components](MidCOM_Components), many of them are available via the [MIDCOM PHP Superglobal](MIDCOM_PHP_Superglobal):
+[[MidCOM]] includes a number of services, many of which are available via the [[midcom accessor]]:
 
 
 - [midcom.services.auth](midcom.services.auth): Authentication, also the base for [ACLs](ACL)
