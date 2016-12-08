@@ -1,58 +1,86 @@
-Midgard Schema is a data abstraction system which is used to define data structures in XML files. Each MgdSchema class corresponds to one table in the database (or two tables, in the case of [MultiLang](MultiLang "wikilink") content). The rows of the table can be accessed as GObjects on the C level and as native objects in PHP, Java and other languages with [Midgard Metadata](Midgard_Metadata "wikilink") attached.
+Midgard Schema is a data abstraction system which is used to define data structures in XML files. Each MgdSchema class corresponds to one table in the database. The rows of the table can be accessed as native objects in PHP with [[Metadata]] attached.
 
 MgdSchema XML structure
 -----------------------
 
-MgdSchema XML definitions include information about fieldnames (which are available as object attributes) and the corresponding data types. Aside from that, they can mark fields as links (allowing querying by linked constraints) and they can also include hierarchic information, i.e. tree structures. Since 8.09, MgdSchema fields can also include indexes and field descriptions.
+MgdSchema XML definitions include information about fieldnames (which are available as object attributes) and the corresponding data types. Aside from that, they can mark fields as links (allowing querying by linked constraints) and they can also include hierarchic information, i.e. tree structures. Here's for example the (slightly shortened) MgdSchema for `midgard_article`:
 
-On the [MidCOM](MidCOM "wikilink") Level, an additional Schema functionality is available via [MidCOM Datamanager](MidCOM_Datamanager "wikilink"). Although they are named quite similar, their actual function is quite different. MgdSchema are used to control the basic data structures, while DM2 schemas are more useful for site-specific modifications of standard functionality.
+```xml
+    <type name="midgard_article" table="article" parent="midgard_topic">
+        <property name="id" type="unsigned integer" primaryfield="id">
+            <description>Local non-replication-safe database identifier</description>
+        </property>
+        <property name="name"     type="string" index="yes">
+            <description>URL name of the article</description>
+        </property>
+        <property name="extra1"   type="string">
+            <description>Extra string field</description>
+        </property>
+        <property name="extra2"   type="string">
+            <description>Extra string field</description>
+        </property>
+        <property name="extra3"   type="string">
+            <description>Extra string field</description>
+        </property>
+        <property name="type"     type="integer" index="yes">
+            <description>Type of the article</description>
+        </property>
+        <property name="up"       type="unsigned integer" link="midgard_article:id" upfield="up">
+            <description>Possible prior part of the article</description>
+        </property>
+        <property name="topic"    type="unsigned integer" link="midgard_topic:id" parentfield="topic">
+            <description>Topic the article is under</description>
+        </property>
+        <property name="title"    type="string">
+            <description>Title of the article</description>
+        </property>
+        <property name="abstract" type="text">
+            <description>Short abstract of the article</description>
+        </property>
+        <property name="content"  type="text">
+            <description>Content of the article</description>
+        </property>
+        <property name="url"      type="string" index="yes">
+            <description>External URL of the article</description>
+        </property>
+        <property name="lang"     type="unsigned integer" link="midgard_language:id">
+            <description>Language the article is in</description>
+        </property>
+    </type>
+```
+
 
 Usage
 -----
 
-[Midgard Query Builder](Midgard_Query_Builder "wikilink") or [Midgard Collector](Midgard_Collector "wikilink") are used to retrieve MgdSchema objects from the database. [Midgard Reflection](Midgard_Reflection "wikilink") is available for writing Schema agnostic applications like [Asgard 2](Asgard_2 "wikilink").
+[[Query Builder]] or [[Midgard Collector]] are used to retrieve MgdSchema objects from the database. [Midgard Reflection](Midgard_Reflection) is available for writing Schema agnostic applications like [[Asgard]].
 
-Custom Schemas are defined in XML files. Running either [Datagard](Datagard "wikilink") or [midgard-schema](midgard-schema "wikilink") will create the corresponding tables in the [Midgard MySQL Database](Midgard_MySQL_Database "wikilink"). The necessary base classes for MidCOM are automatically generated the next time Apache is launched. See [MidCOM Database Abstraction Layer](MidCOM_Database_Abstraction_Layer "wikilink") for a short howto about Schema creation.
 
 Availability
 ------------
 
-In standard [Midgard](Midgard "wikilink") installations, most data structures hve been converted to this new model, including:
+In standard [Midgard](Midgard) installations, at least these MgdSchemas are available:
 
 
-[Articles](Articles "wikilink")
-
-[Attachments](Attachments "wikilink")
-
-[Groups](Groups "wikilink")
-
-[Events](Events "wikilink")
-
-[Hosts](Hosts "wikilink")
-
-[Pages](Pages "wikilink")
-
-[Page Elements](Page_Elements "wikilink")
-
-[Pagelinks](Pagelinks "wikilink")
-
-[Parameters](Parameters "wikilink")
-
-[Persons](Persons "wikilink")
-
-[Snippetdirs](Snippetdirs "wikilink")
-
-[Snippets](Snippets "wikilink")
-
-[Styles](Styles "wikilink")
-
-[Style Elements](Style_Elements "wikilink")
-
-[Topics](Topics "wikilink")
+- [[Articles]]
+- [[Attachments]]
+- [[Groups]]
+- [[Events]]
+- [[Hosts]]
+- [[Pages]]
+- [[Page Elements]]
+- [[Pagelinks]]
+- [[Parameters]]
+- [[Persons]]
+- [[Snippetdirs]]
+- [[Snippets]]
+- [[Styles]]
+- [[Style Elements]]
+- [[Topics]]
 
 They are defined in the file `MgdObjects.xml`
 
-Weblinks
+Links
 --------
 
 
@@ -61,5 +89,3 @@ Weblinks
 <http://www.midgard-project.org/documentation/mgdschema-file-properties/>
 
 <http://www.midgard-project.org/documentation/mgdschema-in-php/>
-
-[Category:Midgard](Category:Midgard "wikilink") [Category:MgdSchema](Category:MgdSchema "wikilink")
