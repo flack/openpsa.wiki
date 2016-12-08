@@ -13,14 +13,12 @@ There are also a number of event handlers that are automatically triggered when 
 public function _on_deleting()
 {
    //your code here
-   //you can use $this to operate on the object in question
    return $proceed //false cancels the operation, true causes it to proceed
 }
 
 public function _on_deleted()
 {
    //your code here.
-   //you can use $this to operate on the object in question
 }
 ```
 
