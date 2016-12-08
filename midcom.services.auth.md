@@ -1,4 +1,4 @@
-This class holds methods which help dealing with authentication and [[ACL]] handling. They can be acessed from elements vie the [MidCOM PHP Superglobal](MidCOM_PHP_Superglobal) in the following form:
+This class holds methods which help dealing with authentication and [[ACL]] handling. They can be acessed from elements vie the global [midcom accessor](midcom accessor) in the following form:
 
 ``` php
 midcom::get()->auth->require_valid_user();
