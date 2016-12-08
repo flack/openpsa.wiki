@@ -56,7 +56,7 @@ modify the Component Output. Style Elements can be called during the
 Content Output Phase from the Style elements `[/style-init](style-init)`
 and `[/style-finish](style-finish)`. Each non-Purecode Component comes
 with a number of default Style Elements that can be overwritten. See
-[Style Engine] for details.
+[[Style Engine]] for details.
 
 MidCOM can also load [[Style Elements]] with the function
 [midcom_show_style](midcom_show_style) from the Style or
