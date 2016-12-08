@@ -13,4 +13,4 @@ Available Classes
 Links
 --------
 
-<http://www.midgard-project.org/api-docs/midcom/dev/li_midcom.baseclasses.html>
+<http://api.openpsa2.org/packages/midcom.baseclasses.html>
