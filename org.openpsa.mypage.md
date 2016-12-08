@@ -1,0 +1,1 @@
+This [component](Components) provides the start page system for OpenPSA. Depending on installed components and access rights, this includes a [calendar](org.openpsa.calendar) list of all current appointments, an overview of the user's [tasks](org.openpsa.projects), latest changes in the [wiki](net.nemein.wiki) and a timetracker widget.
