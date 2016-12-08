@@ -6,8 +6,3 @@ $revisor = new midcom_db_person($article->metadata->revisor);
 $revised = strftime('%x %X', $article->metadata->revised);
 echo 'Article "' . $article->title . '" was last updated on ' . $revised . ' by ' . $revisor->name . "\n";
 ```
-
-Links
---------
-
-[Official documentation](http://www.midgard-project.org/documentation/mgdschema-metadata-object/)
