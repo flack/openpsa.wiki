@@ -25,7 +25,7 @@ Structure
     -   `midcom::get()->rcs` - [[midcom_services_rcs]] object
     -   `midcom::get()->serviceloader` - [[midcom_helper_serviceloader]] object
     -   `midcom::get()->session` - [[midcom_service__sessioning]] object
-    -   `midcom::get()->style` - [[midcom_helper__styleloader]] object
+    -   `midcom::get()->style` - Access point to the [[Style Engine]]
     -   `midcom::get()->toolbars` - Access point to the [MidCOM Toolbars](MidCOM_Toolbars) service
     -   `midcom::get()->tmp` - [[midcom_services_tmp]] object
     -   `midcom::get()->uimessages` - [[midcom_services_uimessages]] object
