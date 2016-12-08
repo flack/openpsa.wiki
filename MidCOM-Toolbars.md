@@ -6,9 +6,9 @@ midcom::get()->toolbars->show();
 
 ## Structure
 
-There are different options for displaying toolbars. The standard is to have a centralized, floating toolbar which combines all options available to the current user in the given path. You can also split this into HTML-only toolbars (currently, there is a view and a node toolbar)
+There are different options for displaying toolbars. The standard is to have a centralized, floating toolbar which combines all options available to the current user in the given path. You can also split this into HTML-only toolbars.
 
-The centralized toolbar is divided into three submenus, Page, Folder and Website. Page holds options for the current content object (like access to the [RCS](no.bergfald.rcs), [[ACL]] and [[Metadata]] systems, to content approval as well as edit and delete links). Folder holds options for the current [Topic](Topics) (controlled by [[midcom.admin.folder]]), while Website contains global options (like Logout and Cache Invalidation)
+The centralized toolbar is divided into four submenus, Page, Folder, Website and Help. Page holds options for the current content object (like access to the [RCS](no.bergfald.rcs), [[ACL]] and [[Metadata]] systems, to content approval as well as edit and delete links). Folder holds options for the current [Topic](Topics) (controlled by [[midcom.admin.folder]]), while Website contains global options (like Logout and Cache Invalidation)
 
 ## Usage in Components
 [[Components]] can include custom commands into the menus. In handlers, both the view and the topic toolbar are available through inherited properties:
