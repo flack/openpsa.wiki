@@ -61,7 +61,7 @@ This will serve the attachment denoted by the given [GUID](GUID). It uses the de
 
 ### `midcom-permalink-<guid>`
 
-This will resolve the given GUID into the MidCOM NAP tree, relocating to the URL corresponding to the node/leaf. The Permalink can be created by using the [MidCOM Constant](MidCOM_Constants) `MIDCOM_NAV_PERMALINK` of any [Navigation](NAP) data array. Upon resolving it, MidCOM will relocate to the automatically computed `MIDCOM_NAV_FULLURL`.
+This will resolve the given GUID into the MidCOM NAP tree, relocating to the URL corresponding to the node/leaf. The Permalink can be created by using the [MidCOM Constant](MidCOM_Constants) `MIDCOM_NAV_PERMALINK` of any [NAP](Navigation) data array. Upon resolving it, MidCOM will relocate to the automatically computed `MIDCOM_NAV_FULLURL`.
 
 ### `midcom-exec-<component>/filename.php`
 
