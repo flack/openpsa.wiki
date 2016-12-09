@@ -25,7 +25,7 @@ These are the folders/files you will typically encounter in components:
 | `navigation.php` | integration into [[MidCOM NAP]] |
 | `viewer.php`| baseclass for request handling |
 
-All components have to provide from `config/manifest.inc` and `midcom/interfaces.php` (which extends `midcom_baseclasses_components_interface`) so that the framework is able to work with them. 
+All components have to provide `config/manifest.inc` and `midcom/interfaces.php` (which extends `midcom_baseclasses_components_interface`) so that the framework is able to work with them. 
 
 Non-Purecode components additionally have to provide `navigation.php` (which extends `midcom_baseclasses_components_navigation`) for integration into the [[Navigation]] service and `viewer.php` (which implements `midcom_baseclasses_components_request`) for integration into the [[Routing]] system. 
 
