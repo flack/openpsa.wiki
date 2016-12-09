@@ -34,7 +34,7 @@ public function _handler_index($handler_id, array $args, array &$data)
 
 ## URL Methods
 
-[[MidCOM]] URL Methods are executed before any component processing is done. They all belong to the domain `midcom` and are executed by adding them at the beginnig of the request URL like this: `midcom-$name-$value`.
+[[MidCOM]] URL Methods are executed before any component processing is done. They all belong to the domain `midcom` and are executed by adding them at the beginning of the request URL like this: `/midcom-$name-$value`.
 
 ### `midcom-substyle-<string>`
 
