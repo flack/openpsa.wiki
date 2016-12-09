@@ -1,6 +1,8 @@
+Routing handles the mapping of URLs to different parts of the application. In [[MidCOM]], there are two main mechanisms to do this:
+
 ## Topic-based Routing
 
-Routing in [[MidCOM]] is based on [[Topics]], which gives you a lot of flexibility in how you structure your site's URL space. If your topic tree looks like this:
+Component routing is based on [[Topics]], which gives you a lot of flexibility in how you structure your site's URL space. If your topic tree looks like this:
 
 ```
 root
