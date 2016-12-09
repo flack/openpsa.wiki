@@ -36,7 +36,7 @@ public function _handler_index($handler_id, array $args, array &$data)
 
 ### `midcom-substyle-<string>`
 
-This will instruct the [[Stlye Engine]] to set a substyle to the current component, which is appended to the style selected by the component at the moment the component style is loaded. The methods `substyle_(append|prepend)` work on the basis of this value then.
+This will instruct the [[Style Engine]] to set a substyle to the current component, which is appended to the style selected by the component at the moment the component style is loaded. The methods `substyle_(append|prepend)` work on the basis of this value then.
 
 Note, that this first assignment is done between `can_handle` and `handle`, so it will serve as a basis for all component-side style switching operations.
 
@@ -50,7 +50,7 @@ This will serve the attachment denoted by the given [GUID](GUID). It uses the de
 
 ### `midcom-permalink-<guid>`
 
-This will resolve the given GUID into the MidCOM NAP tree, relocating to the URL corresponding to the node/leaf. The Permalink can be created by using the [MidCOM Constant](MidCOM_Constants) MIDCOM_NAV_PERMALINK of any NAP data array. Upon resolving it, MidCOM will relocate to the automatically computed MIDCOM_NAV_FULLURL.
+This will resolve the given GUID into the MidCOM NAP tree, relocating to the URL corresponding to the node/leaf. The Permalink can be created by using the [MidCOM Constant](MidCOM_Constants) `MIDCOM_NAV_PERMALINK` of any [Navigation](NAP) data array. Upon resolving it, MidCOM will relocate to the automatically computed `MIDCOM_NAV_FULLURL`.
 
 ### `midcom-exec-<component>/filename.php`
 
