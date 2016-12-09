@@ -36,7 +36,7 @@ public function _handler_index($handler_id, array $args, array &$data)
 
 Component routes can also be called from PHP code by using `midcom_application::dynamic_load`. This allows you to integrate output from a different component into your page:
 
-```
+```php
 // output a list of the user's tasks
 midcom::get()->dynamic_load($projects_relative_url . 'task/list/');
 ``` 
@@ -51,7 +51,7 @@ This will instruct the [[Style Engine]] to set a substyle to the current compone
 
 Note, that this first assignment is done between `can_handle` and `handle`, so it will serve as a basis for all component-side style switching operations.
 
-The substyle URL switch is most useful in conjunction with midcom_application::[dynamic_load](dynamic_load)().
+The substyle URL switch is most useful in conjunction with [[#Dynamic Load]].
 
 ### `midcom-serveattachmentguid-<guid>`
 
