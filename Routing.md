@@ -51,7 +51,7 @@ This will instruct the [[Style Engine]] to set a substyle to the current compone
 
 Note, that this first assignment is done between `can_handle` and `handle`, so it will serve as a basis for all component-side style switching operations.
 
-The substyle URL switch is most useful in conjunction with [[#Dynamic Load]].
+The substyle URL switch is most useful in conjunction with [Dynamic Load](#dynamic-load).
 
 ### `midcom-serveattachmentguid-<guid>`
 
