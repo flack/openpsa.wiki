@@ -36,11 +36,11 @@ public function _handler_index($handler_id, array $args, array &$data)
 
 ### `midcom-substyle-<string>`
 
-This will set a substyle to the current component, which is appended to the style selected by the component at the moment the component style is loaded. The methods `substyle_(append|prepend)` work on the basis of this value then.
+This will instruct the [[Stlye Engine]] to set a substyle to the current component, which is appended to the style selected by the component at the moment the component style is loaded. The methods `substyle_(append|prepend)` work on the basis of this value then.
 
-Note, that this first assignement is done between `can_handle` and `handle`, so it will serve as a basis for all component-side style switching operations.
+Note, that this first assignment is done between `can_handle` and `handle`, so it will serve as a basis for all component-side style switching operations.
 
-The substyle URL switch is most useful in conjunction with midcom_application::[dynamic_load](dynamic_load)(). See also: [Templating in MidCOM](Templating_in_MidCOM)
+The substyle URL switch is most useful in conjunction with midcom_application::[dynamic_load](dynamic_load)().
 
 ### `midcom-serveattachmentguid-<guid>`
 
