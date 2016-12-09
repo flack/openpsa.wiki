@@ -25,7 +25,7 @@ These are the folders/files you will typically encounter in components:
 | `navigation.php` | integration into [[MidCOM NAP]] |
 | `viewer.php`| baseclass for request handling |
 
-Apart from `config/` and `midcom/`, all entries are optional (depending on component type and required functionality)
+All components have to provide from `config/mainfest.inc` and `midcom/interfaces.php`. Non-Purecode components additionally have to provide `navigation.php` and `viewer.php` 
 
 ### Namespacing
 
