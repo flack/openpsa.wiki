@@ -22,12 +22,12 @@ These are the folders/files you will typically encounter in components:
 | `locale/` | contains files with the defined localization strings |
 | `midcom/` | contains the component interface class |
 | `style/` | contains the Component's default [Style Elements](Style_Elements) |
-| `navigation.php` | integration into [[MidCOM NAP]] |
-| `viewer.php`| baseclass for request handling |
+| `navigation.php` | integration into the [[Navigation]] service |
+| `viewer.php`| integration into the [[Routing]] system |
 
 All components have to provide `config/manifest.inc` and `midcom/interfaces.php` (which extends `midcom_baseclasses_components_interface`) so that the framework is able to work with them. 
 
-Non-Purecode components additionally have to provide `navigation.php` (which extends `midcom_baseclasses_components_navigation`) for integration into the [[Navigation]] service and `viewer.php` (which implements `midcom_baseclasses_components_request`) for integration into the [[Routing]] system. 
+Non-Purecode components additionally have to provide `navigation.php` (which extends `midcom_baseclasses_components_navigation`) and `viewer.php` (which implements `midcom_baseclasses_components_request`). 
 
 ### Namespacing
 
