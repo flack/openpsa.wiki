@@ -32,6 +32,15 @@ public function _handler_index($handler_id, array $args, array &$data)
 }
 ```
 
+### Dynamic Load
+
+Component routes can also be called from PHP code by using `midcom_application::dynamic_load`. This allows you to integrate output from a different component into your page:
+
+```
+// output a list of the user's tasks
+midcom::get()->dynamic_load($projects_relative_url . 'task/list/');
+``` 
+
 ## URL Methods
 
 [[MidCOM]] URL Methods are executed before any component processing is done. They all belong to the domain `midcom` and are executed by adding them at the beginning of the request URL like this: `/midcom-$name-$value`.
