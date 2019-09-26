@@ -73,8 +73,4 @@ class my_midcom_dba_classname extends midcom_core_dbaobject
 Weblinks
 --------
 
-<http://www.midgard-project.org/documentation/midcom-dba/>
-
-<http://www.midgard-project.org/documentation/midcom-dba-object-api/>
-
-<http://www.nathan-syntronics.de/midgard/midcom/midcom-2_6/db-api.html>
+<http://www.nathan-syntronics.de/midgard/midcom/midcom-2_6/db-api.html> (historical version)
