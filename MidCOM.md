@@ -1,7 +1,7 @@
 [[MidCOM]] (short for "[[Midgard]] Component Framework") is a framework
 for developing web applications and content management systems. It includes implementations for many services a typical application needs, and an interface for extending it with custom [[Components]]. 
 
-DB access happens a [database abstraction layer](MidCOM DBA) (DBA for short). [[Routing]] is component and
+DB access happens a [database abstraction layer](MidCOM-DBA) (DBA for short). [[Routing]] is component and
 [topic](Topics)-based and can be extended with [[MidCOM URL Methods]] to embed commands into request URLs
 
 ## Services
