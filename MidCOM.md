@@ -1,6 +1,9 @@
-[[MidCOM]] is a framework for developing web applications and content management systems. It includes implementations for many services a typical application needs, and an interface for extending it with custom [[Components]]. 
+[[MidCOM]] is a framework for developing web applications and content management systems. It includes 
 
-DB access happens through a [database abstraction layer](MidCOM-DBA) (DBA for short). [[Routing]] is component and [topic](Topics)-based and can be extended with [[MidCOM URL Methods]] to embed commands into request URLs
+- a [database abstraction layer](MidCOM-DBA)
+- a number of services and generic administration tools (see below)
+- an interface for extending it with custom [[Components]]
+- a [[Routing]] service which allows composing an application out of multiple components (in combination with [topic](Topics))
 
 ## Services
 
@@ -63,8 +66,9 @@ to control different aspects of the MidCOM system, for example:
 
 - [midcom.admin.folder](midcom.admin.folder) - [Topic](Topics) management
 - [midcom.admin.rcs](midcom.admin.rcs) - RCS system
+- [Asgard](Asgard) unifies many of these admin features and provides a generic MidCOM object editor.
 
-[Asgard](Asgard) unifies many of these admin features and provides a generic MidCOM object editor.
+Apart from that, some functionality is available in [[MidCOM URL Methods]].
 
 History
 -------
