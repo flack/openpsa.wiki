@@ -151,9 +151,4 @@ To create your own Datamanager Schema, just override the include path in the [[C
  "schemadb"       => "path-to-my-schema",
 ```
 
-`path-to-my-schema` should then include the schmea you want to use
-
-Links
---------
-
-<http://www.midgard-project.org/documentation/midcom-helper-datamanager2_schema_definition/>
+`path-to-my-schema` should then include the schema you want to use
