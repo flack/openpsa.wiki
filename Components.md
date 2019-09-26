@@ -74,7 +74,7 @@ MidCOM can also load [[Style Elements]] with the function
 Development
 -----------
 
-Components are able to access the functionality of the [[MidCOM]] framework through inheritance
+Components usually provide their functionality through handlers (which correspond to controllers in Symfony e.g) which react to certain URLs registered in the [[Routing]] system. They are able to access the functionality of the [[MidCOM]] framework through inheritance
 of the [[Component Baseclasses]].
 Usually, they are linked to [[Topics]] and make their
 functionality (class methods and data output) available, which consist mostly of [[Style Elements]], included [[Snippets]] and content.
