@@ -44,9 +44,3 @@ midcom::get()->dynamic_load("midcom-substyle-substyle1/topic2/request_url");`
 ```
 
 This calls the Component associated with `topic2` and the Style Element responsible for rendering `request_url`. Because of the use of `midcom-substyle`, MidCOM's Style Engine will look in `/style2/substyle1`, if nothing can be found there, it will look in `/style2`. If both of those don't contain the necessary Style Element, the Component default Style Element will be used.
-
-
-Symlink Content Topic
----------------------
-
-While midcom-substyle and dynamic_load can be used to load an individual object into a different style, some [Components](MidCOM Components) also offer the possibility to create a completely separate "view" of a particular [Topic](Topics) by creating a [Symlink Content Topic](Symlink_Content_Topics). This is a Topic which has its own Style but reuses data available under a different topic, thus allowing to create a completely separate Look and Feel while keeping all data centralized in one spot.
