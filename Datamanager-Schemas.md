@@ -81,19 +81,66 @@ Schema fields have the following main properties:
 
 This is used to tell the system where to store the contents of the field. These can be the fields the object has in the database. In addition to regular Midgard fields, two other possibilities exist:
 
-- parameter - store the content to a [Parameter](Parameters) of the object
-
-- attachment - store the content to a file [Attachment](Attachments) of the object
+- `parameter` - store the content to a [Parameter](Parameters) of the object
+- `attachment` - store the content to a file [Attachment](Attachments) of the object
 
 Furthermore, it is possible to specify `null` as the storage location, which means that no automatic storage will happen or `tmp`, which will save contents in a temporary object.
 
 ### Type
 
-This defines the data type that is expected in this field
+The `type` setting determines how a field's data is treated in PHP
 
-### widget
+- [blobs](midcom_helper_datamanager2_type_blobs) - files
+- [boolean](midcom_helper_datamanager2_type_boolean)
+- [captcha](midcom_helper_datamanager2_type_captcha)
+- [date](midcom_helper_datamanager2_type_date)
+- [image](midcom_helper_datamanager2_type_image)
+- [images](midcom_helper_datamanager2_type_images)
+- [mnrelation](midcom_helper_datamanager2_type_mnrelation) - M:N relations
+- [number](midcom_helper_datamanager2_type_number)
+- [parameters](midcom_helper_datamanager2_type_parameters)
+- [password](midcom_helper_datamanager2_type_password)
+- [photo](midcom_helper_datamanager2_type_photo)
+- [privilege](midcom_helper_datamanager2_type_privilege) - [[ACL]] management
+- [privilegeset](midcom_helper_datamanager2_type_privilegeset)
+- [select](midcom_helper_datamanager2_type_select)
+- [tags](midcom_helper_datamanager2_type_tags) - [net.nemein.tag](net.nemein.tag) objects
+- [text](midcom_helper_datamanager2_type_text) - text based inputs. Uses [[HTMLPurifier]] for input validation
+- [unixdate](midcom_helper_datamanager2_type_unixdate)
 
-This defines the UI element that should be rendered to interact with the value
+### Widgets
+
+The `widget` setting determines how the field will be rendered in the form
+
+#### Standard HTML Widgets
+
+- [checkbox](midcom_helper_datamanager2_widget_checkbox) - creates HTML input type="checkbox"
+- [hidden](midcom_helper_datamanager2_widget_hidden) - creates HTML input type="hidden"
+- [password](midcom_helper_datamanager2_widget_password) - creates HTML input type="password"
+- [radiocheckselect](midcom_helper_datamanager2_widget_radiocheckselect) - creates HTML input type="radio" or type="checkboxs"
+- [select](midcom_helper_datamanager2_widget_select) - creates HTML select
+- [text](midcom_helper_datamanager2_widget_text) - creates HTML input type="text"
+- [textarea](midcom_helper_datamanager2_widget_textearea) - creates HTML textarea
+
+#### Specialized Widgets
+
+- [captcha](midcom_helper_datamanager2_widget_captcha)
+- [downloads](midcom_helper_datamanager2_widget_downloads) - Widget for one or more files
+- [image](midcom_helper_datamanager2_widget_image)
+- [images](midcom_helper_datamanager2_widget_images)
+- [photo](midcom_helper_datamanager2_widget_photo) - Specialized image widget with support for EXIF operations
+
+#### Javascript Widgets
+
+- [tinymce](midcom_helper_datamanager2_widget_tinymce) - TinyMCE widget
+- [codemirror](midcom_helper_datamanager2_widget_codemirror) - CodeMirror widget
+- [privilegecheckbox](midcom_helper_datamanager2_widget_privilegecheckbox) - manages [[ACL]] [[Privileges]] with checkboxes
+- [autocomplete](midcom_helper_datamanager2_widget_autocomplete) - search-based selector
+
+#### AJAX widgets
+
+- [composite](midcom_helper_datamanager2_widget_composite) - for creating multiple entries
+- [privilegeselection](midcom_helper_datamanager2_widget_privilegeselection) - for managing [MidCOM ACL](MidCOM_ACL) privileges
 
 Creating custom Schemas
 -----------------------
