@@ -1,8 +1,7 @@
 This [Purecode Component](Purecode Components) holds the second generation of the [[Datamanager]]. It is configurable via [Datamanager Schemas](Datamanager Schemas).
 
 ### Widgets
-
-Widgets can be used in any forms or views by specifying the widget for one field in the DM2 Schema definition. Most of widgets only work with a few or just one data type. A widget is defined as a class extending `midcom_helper_datamanager2_widget`:
+The `widget` setting determines how the field will be rendered in the form
 
 #### Standard HTML Widgets
 
@@ -21,8 +20,6 @@ Widgets can be used in any forms or views by specifying the widget for one field
 - [image](midcom_helper_datamanager2_widget_image)
 - [images](midcom_helper_datamanager2_widget_images)
 - [photo](midcom_helper_datamanager2_widget_photo) - Specialized image widget with support for EXIF operations
-- [simpledate](midcom_helper_datamanager2_widget_simpledate) - date widget consisting of three dropdowns
-- [simpleposition](midcom_helper_datamanager2_widget_simpleposition) - Simple [Geopositioning](Geopositioning) widget
 
 #### Javascript Widgets
 
@@ -38,12 +35,11 @@ Widgets can be used in any forms or views by specifying the widget for one field
 
 ### Types
 
-Datamanager2 supports a number of types, each of which is defined is a class extending `midcom_helper_datamanager2_type`.
+The `type` setting determines how a field's data is treated in PHP
 
 - [blobs](midcom_helper_datamanager2_type_blobs) - files
 - [boolean](midcom_helper_datamanager2_type_boolean)
 - [captcha](midcom_helper_datamanager2_type_captcha)
-- [composite](midcom_helper_datamanager2_type_composite) - tabular data
 - [date](midcom_helper_datamanager2_type_date)
 - [image](midcom_helper_datamanager2_type_image)
 - [images](midcom_helper_datamanager2_type_images)
@@ -55,7 +51,6 @@ Datamanager2 supports a number of types, each of which is defined is a class ext
 - [privilege](midcom_helper_datamanager2_type_privilege) - [[ACL]] management
 - [privilegeset](midcom_helper_datamanager2_type_privilegeset)
 - [select](midcom_helper_datamanager2_type_select)
-- [table](midcom_helper_datamanager2_type_table) - disabled
 - [tags](midcom_helper_datamanager2_type_tags) - [net.nemein.tag](net.nemein.tag) objects
 - [text](midcom_helper_datamanager2_type_text) - text based inputs. Uses [[HTMLPurifier]] for input validation
 - [unixdate](midcom_helper_datamanager2_type_unixdate)
