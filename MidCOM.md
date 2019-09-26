@@ -3,7 +3,7 @@
 - a [database abstraction layer](MidCOM-DBA)
 - a number of services and generic administration tools (see below)
 - an interface for extending it with custom [[Components]]
-- a [[Routing]] service which allows composing an application out of multiple components (in combination with [[Topics]]
+- a [[Routing]] service which allows composing an application out of multiple components (in combination with [[Topics]])
 
 ## Services
 
