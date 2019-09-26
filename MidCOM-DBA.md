@@ -1,4 +1,4 @@
-The Database Abstraction Layer (DBA) is a wrapper around [[MgdSchema]] objects which provides [[MidCOM]] functionality to [[Midgard]] objects. Internally, this is done by the [[midcom_core_dbaobject]] baseclass that acts as a decorator.
+The Database Abstraction Layer (DBA) is a wrapper around [[MgdSchema]] objects which provides [[MidCOM]] functionality to [[Midgard]] objects. Internally, this is done by the `midcom_core_dbaobject` baseclass that acts as a decorator.
 
 Another important part of this layer is [[midcom_core_querybuilder]], which provides query access to the storage backend.
 
