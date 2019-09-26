@@ -3,7 +3,6 @@
 Development
 -----------
 
-- [Midgard Concepts and Features](Midgard_Concepts_and_Features "wikilink")
 - [MgdSchema](MgdSchema "wikilink")
 - [Query Builder](Query_Builder "wikilink")
 - [Midgard Collector](Midgard_Collector "wikilink")
