@@ -26,11 +26,11 @@ These services are available through `midcom_application` currently:
 
 - `auth` - Access point to [[midcom.services.auth]]
 - `cache` - [[Caching]] service
-- `componentloader` - [[midcom_helper__componentloader]] object. Can be used to load [[Components]]
+- `componentloader` - `midcom_helper__componentloader` object. Can be used to load [[Components]]
 - `dbclassloader` - Access point to [[midcom_services_dbclassloader]]
 - `dbfactory` - Access point to [[midcom_helper__dbfactory]]
 - `i18n` - [[Internationalization]] subsystem
-- `indexer` - [[midcom_services_indexer]] object
+- `indexer` - `midcom_services_indexer` object (uses Solr by default)
 - `metadata` - [[midcom_services_metadata]] object
 - `permalinks` - [[Permalinks]] service
 - `metadata` - [[midcom_services_metadata]] object
@@ -94,9 +94,6 @@ Links
 <https://github.com/flack/openpsa> - github repository (9.0 series)
 
 <http://api.openpsa2.org/> - API documentation
-
-[Content production with
-MidCOM](http://www.midgard-project.org/midcom-permalink-ded2437586408cd03cd4582ba45b91f2)
 
 <http://www.midgard-project.org/documentation/midcom/> - The 8.09 series
 MidCOM documentation page
