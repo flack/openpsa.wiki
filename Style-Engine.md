@@ -8,7 +8,7 @@ This contains general and site-specific layout elements, like the HTML header, n
 <(name-of-the-element)>
 ```
 
-The application output can be included by using the reserved name `content`
+The application (i.e. Component) output can be included by using the reserved name `content`
 
 ```
 <(content)>
