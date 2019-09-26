@@ -1,4 +1,4 @@
-This [Purecode Component](Purecode Components) holds the second generation of the [[Datamanager]]. It is configurable via [Datamanager Schemas](Datamanager Schemas).
+This [library](Purecode-Components) holds the second generation of the [[Datamanager]]. It is configurable via [Datamanager Schemas](Datamanager Schemas).
 
 ### Widgets
 The `widget` setting determines how the field will be rendered in the form
