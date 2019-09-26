@@ -63,12 +63,10 @@ Most administration tasks are handled from the [MidCOM
 Toolbars](MidCOM_Toolbars), which dynamically load a number of plugins
 to control different aspects of the MidCOM system, for example:
 
-[midcom.admin.folder](midcom.admin.folder) - [Topic](Topics) management
+- [midcom.admin.folder](midcom.admin.folder) - [Topic](Topics) management
+- [midcom.admin.rcs](midcom.admin.rcs) - RCS system
 
-[midcom.admin.rcs](midcom.admin.rcs) - RCS system
-
-For MidCOM versions starting at 2.8., [Asgard](Asgard), unifies many of
-these admin features and provides a generic MidCOM object editor.
+[Asgard](Asgard) unifies many of these admin features and provides a generic MidCOM object editor.
 
 History
 -------
@@ -100,5 +98,3 @@ MidCOM](http://www.midgard-project.org/midcom-permalink-ded2437586408cd03cd4582b
 
 <http://www.midgard-project.org/documentation/midcom/> - The 8.09 series
 MidCOM documentation page
-
-<http://trac.midgard-project.org> - developer services (8.09 series)
