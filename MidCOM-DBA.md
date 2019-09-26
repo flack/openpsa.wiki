@@ -73,9 +73,6 @@ class my_midcom_dba_classname extends midcom_core_dbaobject
 Weblinks
 --------
 
-
-<http://bergie.iki.fi/blog/introduction_to_midgards_database_abstraction_system.html>
-
 <http://www.midgard-project.org/documentation/midcom-dba/>
 
 <http://www.midgard-project.org/documentation/midcom-dba-object-api/>
