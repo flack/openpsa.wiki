@@ -10,6 +10,4 @@ The schema files are used to render forms, but also to create content objects fo
 Features include:
 
 - [[Datamanager Schemas]] for the data structure definition.
-- QuickForm methods can be used to customize the form rendering.
-- [AJAX On-Site Editing](AJAX_On-Site_Editing)
-- Custom callbacks can be defined for filtering, executed by QuickForm
+- Symfony Form methods can be used to customize the form rendering, and to add new widgets
