@@ -43,23 +43,18 @@ $qb->add_order('mystring');
 $entries = $qb->execute();
 ```
 
-Creating a Component with a Custom Object Schema
+Creating a Custom Object Schema
 ------------------------------------------------
 
-A small howto from the midgard-users forum:
-
-1.  create component skeleton using for example the scaffold
 2.  create `mgdschema.xml`
-3.  symlink the .xml from `MIDGARD_PREFIX/share/midgard/schema/` using the component name as filename.
-4.  stop apache
-5.  run [midgard-schema](midgard-schema) database_name to get the SQL imported and then metadata etc columns added
-6.  start apache
+3.  run `composer run-script post-install-cmd` (this creates a symlink to the project's `var` dir)
+5.  run `vendor/bin/midgard-portable schema` to get the SQL imported and then metadata etc columns added
 7.  in `manifest.inc` add
 
 ``` php
-'class_mapping' => array(
-    'org_routamc_positioning_location' => 'org_routamc_positioning_location_dba'
-),
+'class_mapping' => [
+    'my_mgdschema_classname' => 'my_midcom_dba_classname'
+],
 ```
 
 1.  in component root create `myclass.php`, below is a basic example based on the definition above:
