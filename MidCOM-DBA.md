@@ -60,10 +60,10 @@ Creating a Custom Object Schema
 1.  in component root create `myclass.php`, below is a basic example based on the definition above:
 
 ``` php
-class org_routamc_positioning_location_dba extends midcom_core_dbaobject
+class my_midcom_dba_classname extends midcom_core_dbaobject
 {
     public $__midcom_class_name__ = __CLASS__;
-    public $__mgdschema_class_name__ = 'org_routamc_positioning_location';
+    public $__mgdschema_class_name__ = 'my_mgdschema_classname';
 }
 ```
 
