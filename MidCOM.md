@@ -34,11 +34,9 @@ These services are available through `midcom_application` currently:
 - `permalinks` - [[Permalinks]] service
 - `metadata` - [[midcom_services_metadata]] object
 - `rcs` - [[midcom_services_rcs]] object
-- `serviceloader` - [[midcom_helper_serviceloader]] object
 - `session` - [[midcom_service__sessioning]] object
 - `style` - Access point to the [[Style Engine]]
 - `toolbars` - Access point to the [MidCOM Toolbars](MidCOM_Toolbars) service
-- `tmp` - [[midcom_services_tmp]] object
 - `uimessages` - [[midcom_services_uimessages]] object
 
 See also:
