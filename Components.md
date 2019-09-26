@@ -14,10 +14,10 @@ These are the folders/files you will typically encounter in components:
 
 | path | description |
 | --- | --- |
-| `config/` | contains the [Component Manifest](Component Manifests), a [config file](Component Configuration), the [[Routing]] information, and optionally the default [[Datamanager Schemas]] |
+| `config/` | contains the [Component Manifest](Component-Manifests), a [config file](Component-Configuration), the [[Routing]] information, and optionally the default [[Datamanager Schemas]] |
 | `cron/` | holds the component's cron jobs, if any |
 | `documentation/` | contains the component's documentation |
-| `exec/` | for scripts called with the [MidCOM URL Method](MidCOM URL Methods) `midcom-exec-` |
+| `exec/` | for scripts called with the [MidCOM URL Method](MidCOM_URL_Methods) `midcom-exec-` |
 | `handler/` | contains the request handler classes |
 | `locale/` | contains files with the defined localization strings |
 | `midcom/` | contains the component interface class |
