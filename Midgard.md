@@ -1,4 +1,4 @@
-[midgard-portable](https://github.com/flack/midgard-portable) is a ActiveRecord implementation based on Doctrine.
+The Midgard API is provided by [midgard-portable](https://github.com/flack/midgard-portable), an ActiveRecord implementation based on Doctrine.
 
 Development
 -----------
