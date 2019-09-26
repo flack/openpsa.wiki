@@ -1,4 +1,4 @@
-OpenPSA (Open Professional Services Automation) is a management suite for software consultancies. It is implemented on top of the [[MidCOM]] framework as a set of [[Components]]:
+This wiki contains information about the [[MidCOM]] framework and about OpenPSA, a management suite for software consultancies. It is implemented as a set of [[Components]]:
 
 -   [contact management](org.openpsa.contacts)
 -   [project management](org.openpsa.projects)
