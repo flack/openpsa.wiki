@@ -6,71 +6,72 @@ Almost all forms in [[Components]] are based on Datamanager Schemas, and their d
 
 Here's an example of what a simple Datamanager Schema might look like:
 
-```
-'default' => [
-    'description' => 'article',
-    'fields'      => [
-        'name' => [
-            'title'   => 'url name',
-            'storage' => 'name',
-            'type'    => 'urlname',
-            'widget'  => 'text',
-            'type_config' => [
-                'allow_catenate' => true,
+```php
+return [
+    'default' => [
+        'description' => 'article',
+        'fields'      => [
+            'name' => [
+                'title'   => 'url name',
+                'storage' => 'name',
+                'type'    => 'urlname',
+                'widget'  => 'text',
+                'type_config' => [
+                    'allow_catenate' => true,
+                ],
+            ),
+            'title' => [
+                'title' => 'title',
+                'storage' => 'title',
+                'required' => true,
+                'type' => 'text',
+                'widget' => 'text',
             ],
-        ),
-        'title' => [
-            'title' => 'title',
-            'storage' => 'title',
-            'required' => true,
-            'type' => 'text',
-            'widget' => 'text',
-        ],
-        'abstract' => [
-            'title' => 'abstract',
-            'storage' => 'abstract',
-            'type' => 'text',
-            'widget' => 'textarea',
-        ],
-        'content' => [
-            'title' => 'content',
-            'storage' => 'content',
-            'required' => true,
-            'type' => 'text',
-            'type_config' => [
-                'output_mode' => 'html'
+            'abstract' => [
+                'title' => 'abstract',
+                'storage' => 'abstract',
+                'type' => 'text',
+                'widget' => 'textarea',
             ],
-            'widget' => 'tinymce',
-        ],
-        'related' => [
-            'title' => 'related stories',
-            'storage' => 'extra3',
-            'type' => 'select',
-            'type_config' => [
-                 'require_corresponding_option' => false,
-                 'allow_multiple' => true,
-                 'options' => [],
-                 'multiple_storagemode' => 'imploded_wrapped',
+            'content' => [
+                'title' => 'content',
+                'storage' => 'content',
+                'required' => true,
+                'type' => 'text',
+                'type_config' => [
+                    'output_mode' => 'html'
+                ],
+                'widget' => 'tinymce',
             ],
-            'widget' => 'autocomplete',
-            'widget_config' => [
-                'clever_class' => 'article',
+            'related' => [
+                'title' => 'related stories',
+                'storage' => 'extra3',
+                'type' => 'select',
+                'type_config' => [
+                    'require_corresponding_option' => false,
+                    'allow_multiple' => true,
+                    'options' => [],
+                    'multiple_storagemode' => 'imploded_wrapped',
+                ],
+                'widget' => 'autocomplete',
+                'widget_config' => [
+                    'clever_class' => 'article',
+                ],
             ],
-        ],
-        'image' => [
-            'title' => 'image',
-            'storage' => null,
-            'type' => 'image',
-            'type_config' => [
-                'filter_chain' => 'resize(800, 600)',
-                'auto_thumbnail' => array(200, 200),
+            'image' => [
+                'title' => 'image',
+                'storage' => null,
+                'type' => 'image',
+                'type_config' => [
+                    'filter_chain' => 'resize(800, 600)',
+                    'auto_thumbnail' => array(200, 200),
+                ],
+                'widget' => 'image',
+                'hidden' => true,
             ],
-            'widget' => 'image',
-            'hidden' => true,
         ],
     ],
-],
-
+];
 ```
 
 Aside from specifying the data type, field name and storage location, Schemas are the place where widgets are assigned to content, and input validation can be triggered.
